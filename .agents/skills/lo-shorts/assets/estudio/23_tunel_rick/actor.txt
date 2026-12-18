@@ -1,0 +1,112 @@
+import red from '../16_rick/cards.js'
+import blue from './cards.js'
+const decks=[{},{}]
+window.ready=Promise.all([red,blue].flatMap((set,i)=>Object.entries(set).map(async ([k,url])=>{
+ const t=await new T.TextureLoader().loadAsync(url);t.colorSpace=T.SRGBColorSpace;t.anisotropy=4;decks[i][k]=t
+})))
+const group=p=>put(new T.Group(),0,0,0,p)
+const pen=unlit(0x281928)
+function card(p,w,h,y,z){
+ const m=mesh(quad,new T.MeshLambertMaterial({alphaTest:.43,side:T.DoubleSide,emissive:0x000000}),0,y,z,p)
+ m.scale.set(w,h,1)
+ return m
+}
+// toonrig.ik2 with human_pole: fixed bend side, limited stretch.
+function link(parent,a,b,dir,r){const p=group(parent);p.visible=false;
+ const bar=()=>mesh(new T.CylinderGeometry(r,r,1,12),pen,0,0,0,p)
+ const A=bar(),B=bar(),joint=ball(pen,0,0,0,r,r,r,p),tip=ball(pen,0,0,0,r,r,r,p)
+ function segment(m,u,v){m.position.copy(u).lerp(v,.5);m.scale.y=u.distanceTo(v);m.rotation.z=Math.atan2(u.x-v.x,v.y-u.y)}
+ return (start,end)=>{
+ p.visible=true;let d=end.clone().sub(start),len=Math.max(.001,d.length()),u=d.normalize()
+ let k=Math.min(1.055,Math.max(1,len/(a+b)))
+ len=Math.min(len,(a+b)*k)
+ const along=(len*len+k*k*(a*a-b*b))/(2*len),lateral=dir*Math.sqrt(Math.max(0,(a*k)**2-along**2))
+ let mid=start.clone().addScaledVector(u,along).addScaledVector(v(-u.y,u.x,0),lateral)
+ let finish=start.clone().addScaledVector(u,len)
+ joint.position.copy(mid);tip.position.copy(finish);segment(A,start,mid);segment(B,mid,finish)
+ return finish
+ }
+}
+const run=[0,1].map(i=>{
+ const root=group(world),torso=group(root),neck=group(torso)
+ const shirt=card(torso,3,2.5,.065,0),head=card(neck,2,2,0,.021),face=card(neck,2,2,0,.032),hat=card(neck,2.3,2.7,.5,.045)
+ const scale=i?.61:.65
+ root.scale.setScalar(scale)
+ const sh=mesh(quad,new T.MeshBasicMaterial({map:halo,color:0x0e0719,transparent:true,depthWrite:false,opacity:.91}),0,.009,0)
+ sh.rotation.x=-PI/2;sh.scale.set(1.62,.87,1)
+ const limbs=[-1,1].map(s=>{
+ const legRoot=group(root),armRoot=group(root)
+ const frontLeg=link(legRoot,.61,.58,s,.04),profileLeg=link(legRoot,.61,.58,1,.04)
+ const frontArm=link(armRoot,.43,.376,s,.035),sideArm=link(armRoot,.43,.376,-1,.035)
+ const toe=ball(pen,0,0,0,.113,.044,.046,legRoot)
+ const hand=ball(pen,0,0,0,.071,.071,.065,armRoot)
+ return (f,phase,side,hip,alert)=>{
+ const q=(phase+(s===1?.5:0))%1,step=q<.36,u=step?q/.36:(q-.36)/.64
+ const lift=step?0:sin(PI*u)**1.45*(.57+.16*cos(PI*u))
+ const stride=16*3.18/30/scale
+ const dx=step?stride*(.18-.36*u):stride*(-.18*cos(PI*u)-.102*sin(PI*2*u))
+ const ankle=v(side?dx:s*(.22+lift*.18),.048+lift,0)
+ legRoot.position.z=-.036
+ for(const m of [...legRoot.children,...armRoot.children])if(m.isGroup)m.visible=false;const end=(side?profileLeg:frontLeg)(v(side?0:s*.123,hip,0),ankle)
+ toe.position.copy(end);toe.position.x+=side?.075:s*.069;toe.rotation.z=side?-.6*lift:0
+ const swing=-cos(2*PI*(q+.06))
+ let shoulder=v(side?.165:s*.235,hip+.823,0)
+ let goal=v(side?.32+.47*swing:s*(.5-.115*swing),hip+.53+swing*.274,0)
+ if(s===1&&!i&&!side)goal.lerp(v(.91,hip+1.21,0),alert)
+ armRoot.position.z=(side?s:swing)>0?.058:-.049
+ hand.position.copy((side?sideArm:frontArm)(shoulder,goal))
+ }
+ })
+ return (f,z,side)=>{
+ const phase=(f/16+i*.44)%1,angle=phase*PI*2
+ const hip=1.087-.075*cos(2*angle-2.02)
+ const x=side?(i?.44:-.41):(i?.53:-.53)+.034*sin(angle)
+ root.position.set(x,0,z+(side?(i?-.72:.28):(i?-.37:.26))+.04*cos(f*.169+i))
+ root.rotation.y=Math.atan2(cam.position.x-x,cam.position.z-root.position.z)
+ sh.position.set(x,.012,root.position.z)
+ torso.position.y=hip
+ torso.rotation.z=side?-.184-.031*sin(2*angle):.068*sin(angle)+.04*cos(f*.092)
+ torso.scale.x=side?.84:1
+ neck.scale.x=side?1.16:1
+ neck.position.set(0,1.5+.018*sin(2*angle-.5),0)
+ const alert=ease(f,123,134)-ease(f,148,160)
+ neck.rotation.z=.055*cos(angle-.5)+.08*sin(f*.12)+(i?-.09:.09)*alert
+ hat.position.y=.517+.036*sin(2*angle-1.1)+.13*alert
+ hat.rotation.z=.053*sin(angle-.87)
+ face.position.x=side?.159:.046*sin(.106*f+i)
+ face.scale.x=side?.83:1
+ const d=decks[i]
+ const expr=f<35?'sly':f<60?'sad':f<117?'wait':f<126+i*5?'open':f<160?'panic':f<180?'squint':f<219?'shock':f<252?'horror':f<266?'open':f<284?'grin':'laugh'
+ const blink=[24,80,117,186,261,280].some(k=>Math.abs(k+i*3-f)<1.4)
+ for(const [m,t] of [[shirt,d.body],[head,d.head],[hat,d.hat],[face,d[blink?'blink':expr]]]){
+ m.material.map=t;m.material.emissiveMap=t;m.material.emissiveIntensity=.24
+ }
+ for(const fn of limbs)fn(f,phase,side,hip,alert)
+ }
+})
+const out=canvas(W,H),g=out.getContext('2d')
+window.draw=f=>{
+ const t=f/30,z=3.18*t,side=f>=60&&f<117
+ let x,y,d,h,aim=0
+ if(f<60){
+ let u=ease(f,0,42)
+ x=-.65+.85*u;y=1.18+.34*u;d=5.38-1.13*u;h=1.13
+ }else if(side){
+ let u=ease(f,61,104)
+ x=-3.18;y=.91+.42*u;d=.39-.63*u;h=1.13;aim=-.082
+ }else if(f<163){
+ let u=ease(f,117,144)
+ x=-.09-.16*u;y=1.61;d=4.04-.76*u;h=1.52;aim=-.08-.09*u
+ }else if(f<219){
+ let u=ease(f,163,205)
+ x=.78-1.38*u;y=2.26-1.13*u;d=5.23-.66*u;h=1.38
+ }else if(f<256){
+ let u=ease(f,219,244)
+ x=.19-.38*u;y=.61+.21*u;d=4.07-.36*u;h=1.21
+ }else{
+ let u=ease(f,256,290)
+ x=-.42+.59*u;y=1.49-.14*u;d=4.16+1.02*u;h=1.19
+ }
+ cam.fov=side?79:55;cam.position.set(x,y,z+d);cam.lookAt(side?0:aim,h,side?z+aim:z)
+ cam.updateProjectionMatrix();cam.updateMatrixWorld()
+

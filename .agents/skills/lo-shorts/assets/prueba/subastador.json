@@ -1,0 +1,9 @@
+{
+  "base": "he_suit",
+  "traje": {
+    "hat": null, "coat": "#182947", "coat_kind": "frock", "vest": "#8f1837",
+    "shirt": "#fff2da", "bowtie": "#d09c45", "moustache": "handlebar",
+    "bodyh": 2.34, "bodyx": 0, "watch": true, "toothpick": false,
+    "hair_front": [[-1.1,-0.92],[0.98,-1.1],[0.84,-0.48],[0.36,-0.66],[-0.37,-0.45],[-0.72,-0.58],[-0.92,-0.12]]
+  }
+}

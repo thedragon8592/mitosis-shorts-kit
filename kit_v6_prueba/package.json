@@ -1,0 +1,10 @@
+{
+  "name": "mitosis-lo-shorts-runtime",
+  "private": true,
+  "description": "Exact pinned Three.js + postprocessing + esbuild runtime for lo-shorts (Mitosis EN/ES)",
+  "dependencies": {
+    "esbuild": "0.28.1",
+    "postprocessing": "6.39.6",
+    "three": "0.187.0"
+  }
+}

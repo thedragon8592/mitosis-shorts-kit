@@ -1,0 +1,25 @@
+{
+  "base": "he_suit",
+  "traje": {
+    "hat": "cap",
+    "hat_col": "#475569",
+    "band": "#b91c1c",
+    "coat": "#8c2432",
+    "coat_kind": "jacket",
+    "vest": "#64748b",
+    "shirt": "#cbd5e1",
+    "bowtie": null,
+    "tie": null,
+    "moustache": null,
+    "beard": false,
+    "stubble": false,
+    "freckles": false,
+    "toothpick": false,
+    "watch": false,
+    "hair": "#1e1b24",
+    "bodyw": 0.62,
+    "bodyh": 2.28,
+    "bodyx": 0,
+    "headk": 1.0
+  }
+}

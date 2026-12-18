@@ -1,0 +1,12 @@
+// GENERATED for 06_bruja_mentalista (33 words, t_drop=18.090s, total=25.420s, 763 frames)
+export const FPS = 30;
+export const OLD_TOTAL = 763;
+export const WORDS: [string, number, number][] = [["Si", 0.0, 0.32], ["me", 0.32, 0.56], ["matas,", 0.56, 1.46], ["caerá", 1.58, 2.24], ["una", 2.24, 2.52], ["maldición", 2.52, 3.44], ["sobre", 3.44, 4.06], ["ti.", 4.06, 4.48], ["¿Qué", 4.98, 5.1], ["maldición?", 5.1, 5.5], ["Morirás", 6.02, 6.62], ["en", 6.62, 6.82], ["exactamente", 6.82, 7.52], ["diez", 7.52, 8.52], ["años.", 8.52, 9.46], ["¿Exactamente", 10.16, 10.74], ["diez?", 10.74, 11.0], ["Exactamente.", 11.86, 12.46], ["Ven", 13.0, 13.18], ["acá.", 13.18, 13.32], ["¿Yo?", 13.58, 13.7], ["Mátala", 13.96, 14.26], ["tú.", 14.26, 14.44], ["¿Y", 14.72, 14.8], ["la", 14.8, 14.92], ["maldición?", 14.92, 15.52], ["Tienes", 15.76, 16.04], ["noventa", 16.04, 16.24], ["y", 16.24, 16.44], ["cuatro,", 16.44, 16.64], ["aprovecha.", 16.96, 17.38], ["¡Hijo", 17.54, 17.8], ["de...!", 17.8, 18.04]];
+export const CAPS: [number, number][] = [[0, 2], [3, 5], [6, 7], [8, 9], [10, 11], [12, 13], [14, 14], [15, 16], [17, 17], [18, 19], [20, 20], [21, 22], [23, 25], [26, 28], [29, 29], [30, 30], [31, 32]];
+export const SHOT_START: Record<string, number> = {"amenaza": 0, "abuelo": 390, "mentalista": 543};
+export const SHOT_REAL: Record<string, number> = {"amenaza": 0.0, "abuelo": 13.0, "mentalista": 18.09};
+export const WORDS_REAL: [string, number, number][] = [["Si", 0.0, 0.32], ["me", 0.32, 0.56], ["matas,", 0.56, 1.46], ["caerá", 1.58, 2.24], ["una", 2.24, 2.52], ["maldición", 2.52, 3.44], ["sobre", 3.44, 4.06], ["ti.", 4.06, 4.48], ["¿Qué", 4.98, 5.1], ["maldición?", 5.1, 5.5], ["Morirás", 6.02, 6.62], ["en", 6.62, 6.82], ["exactamente", 6.82, 7.52], ["diez", 7.52, 8.52], ["años.", 8.52, 9.46], ["¿Exactamente", 10.16, 10.74], ["diez?", 10.74, 11.0], ["Exactamente.", 11.86, 12.46], ["Ven", 13.0, 13.18], ["acá.", 13.18, 13.32], ["¿Yo?", 13.58, 13.7], ["Mátala", 13.96, 14.26], ["tú.", 14.26, 14.44], ["¿Y", 14.72, 14.8], ["la", 14.8, 14.92], ["maldición?", 14.92, 15.52], ["Tienes", 15.76, 16.04], ["noventa", 16.04, 16.24], ["y", 16.24, 16.44], ["cuatro,", 16.44, 16.64], ["aprovecha.", 16.96, 17.38], ["¡Hijo", 17.54, 17.8], ["de...!", 17.8, 18.04]];
+export const END_REAL = 25.420;
+export const VOICE_END = 25.420;
+export const WARP: [number, number][] = [[0, 0], [25.420, 25.420]];
+export const warp = (t: number) => t;

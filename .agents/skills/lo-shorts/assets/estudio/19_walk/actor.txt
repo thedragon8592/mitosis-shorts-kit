@@ -1,0 +1,45 @@
+const frames=[]
+window.ready=Promise.all(window.sheets.map(async (url,i)=>{
+ let t=await new T.TextureLoader().loadAsync(url)
+ t.colorSpace=T.SRGBColorSpace;t.anisotropy=8;frames[i]=t
+}))
+const actor=put(new T.Group(),-.69,0,.24)
+const cards=[]
+function panel(x,y,w,h,parent=actor,px=0,py=0){
+ const geo=new T.PlaneGeometry(w/500,h/500),uv=geo.attributes.uv
+ for(let i=0;i<uv.count;i++)uv.setXY(i,(x+w*uv.getX(i))/740,1-(y+h*(1-uv.getY(i)))/1600)
+ const mesh=shape(geo,new T.MeshBasicMaterial({alphaTest:.4,side:T.DoubleSide}),(x+w/2-370)/500-px,(1582-y-h/2)/500-py,0,parent)
+ mesh.castShadow=true;cards.push(mesh);return mesh
+}
+const full=panel(0,0,740,1600)
+panel(0,0,740,710);panel(0,710,577,890)
+const shoulder=put(new T.Group(),.426,1.744,0,actor)
+panel(577,710,163,890,shoulder,.426,1.744)
+const smooth=(f,a,b)=>{let x=Math.min(1,Math.max(0,(f-a)/(b-a)));return x*x*(3-2*x)}
+const topping=put(new T.Group(),0,0,0,actor)
+for(let i=0;i<5;i++)dot(i===0?0xf7ad22:i%2?0xffe684:0xfff9d4,.062*cos(i*2.4),.057*sin(i*2.4),i===0?.06:0,.066,.07,.062,topping)
+function cast(a,cam,f){
+ const walk=f<41?Math.floor(f/2.55)%8:f>=237?Math.floor((f-237)/2.6)%8:0
+ const enter=Math.min(1,f/40),leave=Math.max(0,(f-237)/62)
+ const reach=smooth(f,41,51)-smooth(f,60,68)
+ const split=f>=41&&f<69
+ for(const m of cards){m.visible=m===full?!split:split;m.material.map=frames[walk]}
+ shoulder.rotation.z=reach*1.03
+ actor.position.set(-.69+.13*leave,0,-2.83+3.075*enter+2.48*leave)
+ actor.rotation.z=-.133*smooth(f,91,146)+.28*smooth(f,159,167)-.147*smooth(f,169,194)
+ actor.rotation.y=.07*Math.sin(f*.13)*(1-reach)
+ topping.visible=f>=219
+ const h=Math.max(0,1-(f-219)/13)
+ topping.position.set(.08+.19*h,3.155+1.08*h*h+.092*sin(PI*smooth(f,232,241))-(walk%4===2?.04:0),.07)
+ topping.rotation.z=.36*f*h
+ if(f<41||f>=161){
+ let end=smooth(f,217,239)
+ cam.fov=56;cam.position.set(-.06-.46*end,2.03+.31*end,6.36-.55*enter+.56*leave)
+ cam.lookAt(-.005-.53*end,1.85+.24*end,0)
+ cam.updateProjectionMatrix();cam.updateMatrixWorld()
+ }else if(f<69){
+ cam.position.set(.44,2.1,1.34);cam.lookAt(.025,1.63,.1);cam.updateMatrixWorld()
+ }else if(f>=101&&f<151){
+ cam.position.set(.01,2.4,2.56-.006*(f-101));cam.lookAt(-.44,2.23,.11);cam.updateMatrixWorld()
+ }
+}

@@ -1,0 +1,3 @@
+# Preservar bytes exactos (LF / CRLF / mixtos) para que los 865 hashes SHA-256
+# de .agents/skills/lo-shorts/references/origen.json coincidan 1:1 en Windows, macOS y Linux.
+* -text

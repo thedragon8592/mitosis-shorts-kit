@@ -1,0 +1,6 @@
+interface:
+  display_name: "Lo · Cortos 2D en escenarios 3D"
+  short_description: "Producción del canal con seis fuentes y checker de Rick"
+  default_prompt: "Usa $lo-shorts para continuar el corto con el estilo aprobado del canal, la escena 3D compartida y los controles de calidad."
+policy:
+  allow_implicit_invocation: true

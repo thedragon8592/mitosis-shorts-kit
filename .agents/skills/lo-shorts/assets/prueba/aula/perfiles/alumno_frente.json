@@ -1,0 +1,21 @@
+{
+  "base": "hand1",
+  "traje": {
+    "hat": null,
+    "shirt": "#3b82f6",
+    "plaid": null,
+    "suspenders": "#1e3a8a",
+    "bandana": null,
+    "moustache": null,
+    "beard": false,
+    "stubble": false,
+    "freckles": false,
+    "toothpick": false,
+    "hair": "#3b2316",
+    "bodyw": 0.58,
+    "bodyh": 2.16,
+    "bodyx": 0,
+    "headk": 1.0,
+    "hair_front": [[-1.08,-0.82],[-0.35,-1.05],[0.45,-1.02],[1.05,-0.75],[0.78,-0.36],[0.18,-0.58],[-0.42,-0.40],[-0.92,-0.12]]
+  }
+}

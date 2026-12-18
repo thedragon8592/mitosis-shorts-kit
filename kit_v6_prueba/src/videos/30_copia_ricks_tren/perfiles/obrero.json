@@ -1,0 +1,21 @@
+{
+  "base": "hand1",
+  "traje": {
+    "hat": "bowler",
+    "hat_col": "#6e553c",
+    "band": "#2b211a",
+    "shirt": "#8c2d2d",
+    "plaid": "#282022",
+    "bandana": null,
+    "suspenders": "#3b2c24",
+    "hair": "#4a3626",
+    "stubble": false,
+    "freckles": false,
+    "beard": false,
+    "toothpick": false,
+    "bodyw": 0.60,
+    "bodyh": 2.22,
+    "bodyx": 0,
+    "headk": 1.0
+  }
+}

@@ -1,0 +1,56 @@
+const runners=[0,1].map(i=>{
+ const style={skin:'#fffaf2',skinShade:[.82,.76,.89],stripeA:'#f92238',stripeB:'#ffbd4c',bandana:'#ffb621',dots:'#ffdd87',hair:{color:i?'#391b37':'#412032',theta:i?.98:.84,amp:i?.19:.09,tufts:i?5:0,spikes:7},clothes:[{t:'plain',color:i?'#0cbbbe':'#eb2240'},{t:'band',s0:.11,s1:.21,color:i?'#123457':'#642039'},{t:'panel',s0:.21,s1:1.15,a:.093,color:i?'#fff8bf':'#ffeab7'},{t:'buttons',ang:.22,s0:.36,s1:.89,n:3,r:.039,color:'#1a1736'}]}
+ if(i)style.hat=null;else style.mark={t:'mustache'}
+ let last
+ const scale=i?.636:.68
+ const moods=[[0,{eyes:'moon',mouth:'smirk',lid:.58}],[32,{eyes:'O',mouth:'wavy',brows:{ang:.18,height:.03}}],[62,{eyes:'moon',lid:.36,mouth:'line',brows:{ang:-.27,height:.01}}],[111,{eyes:'O',mouth:'line'}],[126+i*5,{eyes:'O',mouth:'o',mouthScale:1.78,brows:{ang:.22,height:.08}}],[164,{eyes:'chevron',mouth:'teeth'}],[184,{eyes:'O',mouth:'wavy',brows:{ang:.28,height:.065}}],[222,{eyes:'O',mouth:'o',mouthScale:1.45,brows:{ang:.21,height:.06}}],[255,{eyes:'moon',mouth:'smile',lid:.42}],[272,{eyes:'arc',mouth:'laugh',mouthOpen:.86}]]
+ return (f,z,side)=>{
+ if(last){world.remove(last);disposeCharacter(last)}
+ const ph=(f/16+i*.44)%1,th=2*PI*ph
+ const x=(i?.51:-.51)+.036*cos(th+.4),depth=z+(side?(i?-.71:.34):(i?-.42:.23))+.065*sin(f*.163+i*2)
+ const sp=3.18/30/scale,span=16*sp
+ function foot(sign){
+  const q=(ph+(sign>0?.5:0))%1,u=Math.max(0,(q-.35)/.65),k=sin(PI*u)
+  const stride=q<.35?span*(.175-q):span*(-.175*cos(PI*u)-.65/(2*PI)*sin(2*PI*u))
+  return {p:[sign*(.196+.061*k),.034+.61*k*k*(1+.38*cos(PI*u)),stride],heading:sign*.18,toe:-.79*k*cos(PI*u)}
+ }
+ let face=moods[0][1]
+ for(const [a,b] of moods.slice(1))if(f>=a)face=faceChange(face,b,ramp(f,a,a+5))
+ const look=ramp(f,32,45)-ramp(f,57,66),panic=ramp(f,122,132)-ramp(f,151,164)
+ face={...face,blink:Math.max(face.blink||0,blinkAt(f,[22+i*6,78+i*2,117,177,210+i*7,264]))}
+ const y=1.12-.079*cos(th*2-1.96)
+ const pump=cos(th+.76)
+ const hand=k=>[k*(.48-.084*k*pump),y+.68+.26*k*pump,.43+.496*k*pump]
+ let left=hand(1)
+ if(!i)left=left.map((v,j)=>v+([.92,y+1.46,.68][j]-v)*panic)
+ const pose={hips:[0,y,0],turn:-.32*pump,lean:[.046*sin(th),.205+.04*cos(th*2)],head:{turn:(side?-.33:-.045)+.112*sin(th)+(i?-.53:.59)*look-.22*panic,tilt:.064*pump+.1*look,dy:.026*sin(th*2-.6),swing:sin(th)},face,handR:hand(-1),handL:left,footR:foot(-1),footL:foot(1),kneePoleR:[-.21,.08,1],kneePoleL:[.21,.08,1],elbowPoleR:[-.61,-.71,-1],elbowPoleL:[.61,-.71,-1]}
+ const local=p=>p.clone().sub(v(x,0,depth)).multiplyScalar(1/scale).toArray()
+ const env=lamps.slice().sort((a,b)=>abs(a.position.z-depth)-abs(b.position.z-depth)).slice(0,2).map(o=>({pos:local(o.position),color:'#'+o.color.getHexString(),strength:.89,reach:6.8}))
+ last=buildCharacter(pose,style,{cam:local(cam.position),light:lights.sunDir.toArray(),shadow:'#0e061a',shadowStrength:.92,site:{color:'#fff4e7',ambient:'#c4c5ff',lamps:env}})
+ last.scale.setScalar(scale);put(last,x,0,depth)
+ }
+})
+const out=canvas(W,H),g=out.getContext('2d')
+window.draw=f=>{
+ const t=f/30,z=3.18*t
+ let x,y,d,h=1.17,a=0,side=false,lens=87.7,roll=0
+ if(f<60){
+  const k=ramp(f,12,34)
+  x=-.45+.016*f;y=1.47-.58*k;d=3.58-.008*f-.49*k;roll=.03*cos(f*.072)
+ }else if(f<117){
+  side=true;const k=ramp(f,74,96)
+  x=-3.24+.28*k;y=.57+.78*k;d=.53-.014*(f-60);h=1.02;lens=82;roll=-.04*sin(.08*f)
+ }else if(f<160){
+  const k=ramp(f,121,142)
+  x=-.07-.34*k;y=1.59;d=2.75-.95*k;a=-.15-.33*k;h=1.6;lens=74
+ }else if(f<220){
+  const k=ramp(f,160,182)
+  x=.08+.74*sin((f-160)*.118);y=1.58+.76*k-.025*Math.max(0,f-183);d=1.95+2.05*k-.009*(f-160);h=1.46-.17*k;roll=.053*sin(f*.118)
+ }else if(f<256){
+  x=.4-.019*(f-220);y=.225+.38*ramp(f,225,246);h=.89;d=2.36+.019*(f-220);lens=91
+ }else{
+  const k=ramp(f,264,285)
+  x=-.54+.022*(f-256);y=1.52;h=1.31;d=3.64-.009*(f-256)-.48*k;lens=78
+ }
+ cam.position.set(x,y,z+d);cam.fov=lens;cam.lookAt(a,h,side?z-.09:z);cam.rotateZ(roll);cam.updateProjectionMatrix();cam.updateMatrixWorld()
+ lights.fit(cam,14,6)

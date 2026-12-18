@@ -1,0 +1,24 @@
+{
+  "base": "he_suit",
+  "traje": {
+    "hat": null,
+    "coat": "#2353a4",
+    "coat_kind": "frock",
+    "vest": "#d4a034",
+    "shirt": "#f8fafc",
+    "bowtie": null,
+    "tie": null,
+    "moustache": null,
+    "beard": false,
+    "stubble": false,
+    "freckles": false,
+    "toothpick": false,
+    "watch": false,
+    "hair": "#17151e",
+    "bodyw": 0.62,
+    "bodyh": 2.38,
+    "bodyx": 0,
+    "headk": 1.02,
+    "hair_front": [[-0.95,-0.72],[-0.35,-1.04],[0.35,-1.04],[0.95,-0.72],[0.78,-0.52],[0.0,-0.68],[-0.78,-0.52]]
+  }
+}
