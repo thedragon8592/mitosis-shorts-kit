@@ -1,8 +1,10 @@
 # Pasar de la guía a una escena
 
+> Para producciones nuevas sigue [Estudio v2](estudio-v2.md). Esta página conserva los comandos históricos de aula, sala y túnel y las dependencias del entorno.
+
 Ejecutar desde la raíz de lo en PowerShell. Se necesitan Node, Python con NumPy, OpenCV, Pillow y Playwright, además del Chromium de Remotion y las dependencias esbuild, Three.js y postprocessing instaladas en kit_v6_prueba. El compilador resuelve una sola copia de Three.js incluso si hay otra versión instalada en la raíz. En otro equipo indicar --proyecto con la carpeta del proyecto que contiene node_modules y el Chromium de Windows. El ZIP de la skill contiene los módulos y las pruebas, excluye el entorno.
 
-## Empezar una historia
+## Reproducir el aula histórica
 
 Elegir una ruta nueva para el episodio. Este ejemplo crea tres archivos editables en la carpeta elegida. No modifica los originales ni exige instalar Blender.
 

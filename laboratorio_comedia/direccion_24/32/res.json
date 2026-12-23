@@ -1,0 +1,37 @@
+{
+ "i": 32,
+ "id": "HzwgEAU-tbM",
+ "url": "https://www.youtube.com/shorts/HzwgEAU-tbM",
+ "canal": "UCoGDh1Xa3kUCpok24JN5DKA",
+ "titulo": "Ustedes stalkean? 🤔",
+ "dia": "20231128",
+ "sha256": "b0c644fe278af9e622012ca07dc4bef9f92977696756b98eaf5739471fa0122a",
+ "w": 360,
+ "h": 640,
+ "fps": 27.57794,
+ "frames": 299,
+ "s": 10.842,
+ "audio_s": 10.8902,
+ "fin_previo": 210,
+ "voz_previa": false,
+ "cortes_previos": [
+  55,
+  114,
+  137,
+  162,
+  210,
+  236
+ ],
+ "scenedetect": [
+  10,
+  55,
+  114,
+  137,
+  162,
+  210,
+  236,
+  239,
+  243
+ ],
+ "muestreo": 60
+}

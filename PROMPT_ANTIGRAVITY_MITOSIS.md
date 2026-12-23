@@ -12,6 +12,9 @@ Hola. Vamos a trabajar juntos en el canal Mitosis (English), que es el canal gem
 Antes de hacer cualquier video, sigue estos pasos en orden:
 
 1. Lee por completo las reglas del proyecto y la skill principal:
+   - CONTEXT.md
+   - .agents/skills/lo-shorts/references/actuacion-realista.md
+   - .agents/skills/lo-direccion/SKILL.md
    - AGENTS.md
    - GEMINI.md
    - .agents/skills/lo-shorts/SKILL.md

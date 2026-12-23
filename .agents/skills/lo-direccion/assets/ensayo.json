@@ -1,0 +1,22 @@
+{
+  "modo":"ensayo","fps":30,"total":99,
+  "objetos":["sobre"],
+  "voces":{"alumno":"Español latino. Niño hablando a una adulta cercana.","profe":"Español latino. Adulta a un metro del niño."},
+  "turnos":[
+    {"id":"alumno","desde":3,"fin":45,"intencion":"Pide permiso sin levantar la mirada.","apoyo":"sustantivo final","salida":"Más bajo. Deja una pequeña respiración."},
+    {"id":"profe","desde":51,"fin":79,"durante":"La mirada comprueba el sobre.","intencion":"Confirma lo que ya sospechaba.","apoyo":"primera palabra","salida":"Termina seco, sin sonreír."}
+  ],
+  "actuacion":{
+    "alumno":[[0,"idle","wait",{"mirar":[0.49,1.66,0]}],[5,"present","neutral",{"mirar":[0,1.05,0.3]}],[49,"idle","wait",{"mirar":[0.49,1.66,0]}],[77,"slump","sad",{"mirar":[0,1.05,0.3]}]],
+    "profe":[[0,"idle","neutral",{"mirar":[-0.49,1.39,0]}],[25,"think","wait",{"mirar":[0,1.05,0.3]}],[48,"idle","smirk",{"mirar":[-0.49,1.39,0]}],[79,"cross","neutral",{"mirar":[-0.49,1.39,0]}]]
+  },
+  "planos":[
+    {"desde":0,"fin":24,"foco":"alumno","cambio":"Se ve quién ofrece el objeto y a quién.","claves":[{"f":0,"pos":[0,1.12,3.12],"mira":[0,1.05,0],"fov":68},{"f":23,"pos":[0,1.14,2.94],"mira":[0,1.05,0],"fov":68}]},
+    {"desde":24,"fin":43,"foco":"profe","cambio":"La profesora ya detectó el problema.","claves":[{"f":24,"pos":[0.28,1.4,1.42],"mira":[0.49,1.43,0],"fov":58}]},
+    {"desde":43,"fin":63,"foco":"sobre","cambio":"El detalle confirma la sospecha.","claves":[{"f":43,"pos":[0,1.22,1.21],"mira":[0,1.05,0.3],"fov":52}]},
+    {"desde":63,"fin":99,"foco":"alumno","cambio":"Cae el hombro mientras la profesora aún habla.","claves":[{"f":63,"pos":[-0.18,1.38,1.51],"mira":[-0.49,1.25,0],"fov":62}]}
+  ],
+  "acciones":[{"desde":25,"fin":43,"foco":"profe","detalle":"Mirar el objeto sin girar todo el torso."},{"desde":43,"fin":63,"foco":"sobre","detalle":"Mostrar el sello rojo."},{"desde":77,"fin":97,"foco":"alumno","detalle":"Aflojar el hombro."}],
+  "sonidos":[{"fuente":"roce de papel","contacto":43,"ataque":43,"distancia":"primer término"}],
+  "musica":[{"desde":4,"fin":44,"ultimo_dato":41,"funcion":"Sostener la expectativa.","salida":"Dejar solo el papel."}]
+}

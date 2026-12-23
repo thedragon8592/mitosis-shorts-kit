@@ -1,0 +1,13 @@
+import a0 from "./juanito/cards.js"
+import a1 from "./vendedor/cards.js"
+import a2 from "./profesora/cards.js"
+import a3 from "./vera/cards.js"
+import a4 from "./nico/cards.js"
+import a5 from "./lucho/cards.js"
+import a6 from "./socio/cards.js"
+import a7 from "./anita/cards.js"
+import a8 from "./patricia/cards.js"
+import a9 from "./tere/cards.js"
+import a10 from "./eva/cards.js"
+import a11 from "./tito/cards.js"
+export default Object.freeze({"juanito":a0,"vendedor":a1,"profesora":a2,"vera":a3,"nico":a4,"lucho":a5,"socio":a6,"anita":a7,"patricia":a8,"tere":a9,"eva":a10,"tito":a11})

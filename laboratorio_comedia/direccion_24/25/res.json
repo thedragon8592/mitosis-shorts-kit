@@ -1,0 +1,33 @@
+{
+ "i": 25,
+ "id": "a59NX6wboQ8",
+ "url": "https://www.youtube.com/shorts/a59NX6wboQ8",
+ "canal": "UCoGDh1Xa3kUCpok24JN5DKA",
+ "titulo": "Si Los Humanos Fueran Animales",
+ "dia": "20240122",
+ "sha256": "d24ed1e66e2b721ba82731e3ceed02919ee51a7eafb0178df6121d2dde0df86e",
+ "w": 360,
+ "h": 640,
+ "fps": 30.0,
+ "frames": 238,
+ "s": 7.9333,
+ "audio_s": 7.9644,
+ "fin_previo": 238,
+ "voz_previa": true,
+ "cortes_previos": [
+  19,
+  32,
+  49,
+  112,
+  161
+ ],
+ "scenedetect": [
+  19,
+  32,
+  48,
+  112,
+  163,
+  169
+ ],
+ "muestreo": 48
+}

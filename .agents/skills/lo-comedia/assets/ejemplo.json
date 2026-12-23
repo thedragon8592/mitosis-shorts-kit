@@ -1,0 +1,100 @@
+{
+  "titulo": "La alumna nueva",
+  "duracion_s": 15,
+  "fps": 30,
+  "reparto": {
+    "profe": {
+      "rol": "profesora",
+      "edad": "adulta",
+      "voz": "voz profesora"
+    },
+    "juanito": {
+      "rol": "alumno",
+      "edad": "niño",
+      "voz": "voz Juanito"
+    },
+    "mama": {
+      "rol": "madre",
+      "edad": "adulta",
+      "voz": "voz mamá"
+    },
+    "zorro": {
+      "rol": "mascota",
+      "edad": "joven",
+      "voz": null
+    }
+  },
+  "deseo": "Juanito quiere esquivar la pregunta.",
+  "obstaculo": "Se ve y se oye la habitación entera.",
+  "expectativa": "Mamá le pasará la respuesta sin que se note.",
+  "giro": "La profesora evalúa a la persona que respondió.",
+  "prueba_visual": "Mamá se congela y el niño tiene que soplarle.",
+  "ultimo_gesto": "El pulgar asoma sin que mamá pierda la pose.",
+  "sin_audio": "Se entiende que copian la pose. El punto requiere pizarra o subtítulo.",
+  "sin_imagen": "Se oye el cambio de destinatario, se pierde el pulgar.",
+  "sustraccion": "Sin premiar a la madre no se entiende por qué es su turno.",
+  "desplazamiento": "Si la segunda pregunta llega antes de la sonrisa no parece que haya caído en la trampa.",
+  "beats": [
+    {
+      "inicio": 0,
+      "fin": 2.3,
+      "funcion": "siembra",
+      "actor": "profe",
+      "texto": "Juanito, ¿siete por ocho?",
+      "accion": "En la pantalla mira a Juanito. La galleta se detiene."
+    },
+    {
+      "inicio": 2.3,
+      "fin": 5.1,
+      "funcion": "complicacion",
+      "actor": "mama",
+      "accion": "Intenta taparse la boca. El micro sigue verde."
+    },
+    {
+      "inicio": 5.1,
+      "fin": 6.5,
+      "funcion": "intento",
+      "actor": "mama",
+      "texto": "Cincuenta y seis.",
+      "accion": "Susurra detrás de la pantalla."
+    },
+    {
+      "inicio": 6.8,
+      "fin": 9.3,
+      "funcion": "giro",
+      "actor": "profe",
+      "texto": "Muy bien, señora. Un punto.",
+      "accion": "Anota. Mamá sonríe."
+    },
+    {
+      "inicio": 9.3,
+      "fin": 11.4,
+      "funcion": "escalada",
+      "actor": "profe",
+      "texto": "¿Y nueve por siete?",
+      "accion": "Sostiene la mirada hacia mamá."
+    },
+    {
+      "inicio": 11.4,
+      "fin": 13.3,
+      "funcion": "preparacion",
+      "actor": "mama",
+      "accion": "Se congela en la misma postura que Juanito."
+    },
+    {
+      "inicio": 13.3,
+      "fin": 14.4,
+      "funcion": "remate",
+      "actor": "juanito",
+      "texto": "Sesenta y tres.",
+      "accion": "Responde entre dientes mirando de lado."
+    },
+    {
+      "inicio": 14.4,
+      "fin": 15,
+      "funcion": "reaccion",
+      "actor": "mama",
+      "accion": "Asoma un pulgar por la canasta."
+    }
+  ]
+}

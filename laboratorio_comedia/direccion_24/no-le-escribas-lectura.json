@@ -1,0 +1,172 @@
+{
+  "titulo": "No le escribas (2:17 AM)",
+  "duracion": 50,
+  "bloques": [
+    {
+      "desde": 0,
+      "fin": 2,
+      "nombre": "El pulgar",
+      "nota": "Vale y el borrador bastan para plantear el peligro. El dedo debe dejar libre el botón.",
+      "reserva": 0,
+      "turnos": []
+    },
+    {
+      "desde": 2,
+      "fin": 4,
+      "nombre": "La entrada",
+      "nota": "Lucas quiere frenar el dedo sin asustar a Andrés. Dejar que el aire se le acabe al final.",
+      "reserva": 0,
+      "turnos": [
+        {
+          "id": "Lucas",
+          "texto": "¡QUIETO AHÍ, ANDRÉS! ¡SUELTA EL CELULAR!"
+        }
+      ]
+    },
+    {
+      "desde": 4,
+      "fin": 7,
+      "nombre": "La defensa",
+      "nota": "Andrés protege el teléfono antes de buscarle los ojos.",
+      "reserva": 0,
+      "turnos": [
+        {
+          "id": "Andrés",
+          "texto": "¡No te acerques, Lucas! ¡Yo sé que Valentina todavía siente cosas por mí!"
+        }
+      ]
+    },
+    {
+      "desde": 7,
+      "fin": 11,
+      "nombre": "La orden",
+      "nota": "El nombre del servicio sale como una prueba que ya han discutido. La última instrucción va más baja.",
+      "reserva": 0,
+      "turnos": [
+        {
+          "id": "Lucas",
+          "texto": "¡Andrés, te bloqueó hasta de Spotify! Baja ese pulgar despacio."
+        }
+      ]
+    },
+    {
+      "desde": 11,
+      "fin": 15,
+      "nombre": "El cargador",
+      "nota": "Que el público pueda encontrar el cable un instante antes que Andrés. La punta conectada al equipo lo identifica mejor que un enchufe suelto.",
+      "reserva": 0,
+      "turnos": [
+        {
+          "id": "Andrés",
+          "texto": "¡Solo le voy a pedir mi cargador!"
+        },
+        {
+          "id": "Lucas",
+          "texto": "¡Tu cargador está enchufado atrás tuyo, huevón!"
+        }
+      ]
+    },
+    {
+      "desde": 15,
+      "fin": 20,
+      "nombre": "El perro",
+      "nota": "Lucas conoce esa historia demasiado bien. Una mirada que se le escapa basta.",
+      "reserva": 0,
+      "turnos": [
+        {
+          "id": "Andrés",
+          "texto": "¡Me dio \"me encanta\" a una historia hace un mes!"
+        },
+        {
+          "id": "Lucas",
+          "texto": "¡ERA UNA FOTO DE TU PERRO! ¡NI SIQUIERA SALÍAS TÚ!"
+        }
+      ]
+    },
+    {
+      "desde": 20,
+      "fin": 26,
+      "nombre": "La amenaza",
+      "nota": "Dos voces, una amenaza lenta y una caída de rodillas. Probar primero este bloque a oído. Con texto en pantalla hay que justificar el paso del botón de enviar al micrófono.",
+      "reserva": 0,
+      "turnos": [
+        {
+          "id": "Andrés",
+          "texto": "No me obligues... voy a mandar una nota de voz de seis minutos llorando con Sin Bandera de fondo."
+        },
+        {
+          "id": "Lucas",
+          "texto": "¡NO! ¡PIENSA EN TU DIGNIDAD! ¡SE LO VA A REENVIAR A SUS AMIGAS!"
+        }
+      ]
+    },
+    {
+      "desde": 26,
+      "fin": 34,
+      "nombre": "La reconciliación",
+      "nota": "Lucas afloja la mano antes de acercarse. Sostener la mirada cuesta tiempo. La pausa de 0,4 s viene escrita en la propuesta.",
+      "reserva": 0.4,
+      "turnos": [
+        {
+          "id": "Lucas",
+          "texto": "Hermano... mírame. Tú vales muchísimo más que un \"visto\" a las dos de la mañana. Mereces a alguien que te quiera de verdad. Dame el teléfono."
+        }
+      ]
+    },
+    {
+      "desde": 34,
+      "fin": 38,
+      "nombre": "La entrega",
+      "nota": "La voz se afloja. Andrés entrega el aparato al terminar de confiar en Lucas. Conservar la posición de la mano al cortar.",
+      "reserva": 0,
+      "turnos": [
+        {
+          "id": "Andrés",
+          "texto": "Tienes razón, hermano... gracias por cuidarme siempre."
+        }
+      ]
+    },
+    {
+      "desde": 38,
+      "fin": 41,
+      "nombre": "Dos teléfonos",
+      "nota": "El de Andrés queda a la vista en la mesa, apagado. Suena el de Lucas en el bolsillo. Cortar el piano con el aviso.",
+      "reserva": 0,
+      "turnos": []
+    },
+    {
+      "desde": 41,
+      "fin": 46,
+      "nombre": "La nota de Valentina",
+      "nota": "Sin burla marcada. Habla desde el otro cuarto, preocupada por la pizza. Mantener la cara de Andrés a la vista mientras reconoce a quién escucha.",
+      "reserva": 0,
+      "turnos": [
+        {
+          "id": "Valentina",
+          "texto": "Mi amor, ¿ya se durmió el intenso de Andrés o sigue llorando por mí? Ven a tu cuarto que ya se enfría la pizza."
+        }
+      ]
+    },
+    {
+      "desde": 46,
+      "fin": 49,
+      "nombre": "La despedida",
+      "nota": "Separar el mensaje de la despedida con el gesto de soltar el micrófono. Lucas puede seguir sonando considerado.",
+      "reserva": 0,
+      "turnos": [
+        {
+          "id": "Lucas",
+          "texto": "Ya voy, Vale, ya soltó el celular. Descansa, bro."
+        }
+      ]
+    },
+    {
+      "desde": 49,
+      "fin": 50,
+      "nombre": "La puerta",
+      "nota": "Comparar el golpe de la puerta por sí solo con la versión reforzada. Ver si se entiende la mano de Andrés todavía suspendida.",
+      "reserva": 0,
+      "turnos": []
+    }
+  ]
+}

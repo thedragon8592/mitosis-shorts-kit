@@ -37,13 +37,15 @@ def main():
     parser.add_argument('--out',type=Path,required=True)
     parser.add_argument('--ancho',type=int,default=360,choices=[270,360,540,720,1080])
     parser.add_argument('--contraste',action='store_true',help='Aislar sombra, reflejo y luz en la primera vista solicitada de sala o aula')
+    parser.add_argument('--vista',choices=['cuerpo','cara','viaje','carrera'],help='Modo del banco de pruebas v2 con --entrada')
     parser.add_argument('--luz',choices=['dia','libre'],help='Avisos para un interior de día. Por defecto activos solo en aula.')
-    parser.add_argument('--escena',choices=['sala','tunel','aula'],default='sala')
+    parser.add_argument('--escena',choices=['sala','tunel','aula'],help='Por defecto usa sala para Palomitas y aula con --entrada personalizada.')
     parser.add_argument('--entrada',type=Path,help='Adaptación local de una de las dos escenas. Exporta las mismas funciones de prueba y dibujo')
     parser.add_argument('--total',type=int,default=300,help='Número de fotogramas de la adaptación')
     parser.add_argument('--frames',help='Lista de fotogramas separados por coma o todos')
     parser.add_argument('--reusar-tarjetas',action='store_true',help='Solo con una carpeta propia generada por este script')
     args=parser.parse_args()
+    if not args.escena: args.escena='aula' if args.entrada else 'sala'
     integrity()
     project=args.proyecto.resolve()
     dest=args.out.resolve()
@@ -95,6 +97,10 @@ def main():
         page.add_script_tag(path=str(dest/'visor.js'))
         if errors:raise RuntimeError(errors)
         page.evaluate('ready.then(()=>true)')
+        if args.vista:
+            if not page.evaluate('!!window.estudio'):
+                raise ValueError('--vista requiere el estudio v2')
+            page.evaluate('v=>{ window.estudio.opciones.encuadre=v }',args.vista)
         # Ensayar también el contacto real en la malla, independientemente de los planos solicitados.
         contact=page.evaluate('typeof window.checkTouch === "function" ? window.checkTouch() : null')
         if contact is None:raise RuntimeError('Define checkTouch() con las distancias de contacto o [] para una toma sin contactos.')
@@ -144,7 +150,7 @@ def main():
             captures.append(report)
             print(file.name,flush=True)
         browser.close()
-    (images/'datos.json').write_text(json.dumps({'prueba':args.escena,'contactos_m':contact or None,'carrera':stride,'camara':camera,'frames':captures},indent=2),encoding='utf8')
+    (images/'datos.json').write_text(json.dumps({'prueba':args.entrada.stem if args.entrada else args.escena,'vista':args.vista,'contactos_m':contact or None,'carrera':stride,'camara':camera,'frames':captures},indent=2),encoding='utf8')
     dia=args.luz=='dia' if args.luz else aula
     avisos=alertas(fotos) if dia else {}
     medianas={k:round(float(np.median([a[k] for a in fotos])),2) for k in fotos[0] if k!='f'}

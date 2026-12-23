@@ -1,0 +1,33 @@
+{
+ "i": 8,
+ "id": "G-an-UWcoSk",
+ "url": "https://www.youtube.com/shorts/G-an-UWcoSk",
+ "canal": "UCoGDh1Xa3kUCpok24JN5DKA",
+ "titulo": "Cuando no entiende \"Solo la puntita\"",
+ "dia": "20220208",
+ "sha256": "cd7a6c0352e9ae3d445ba5464ec90d1de8084e942107b24f8ed382bf744941b3",
+ "w": 406,
+ "h": 720,
+ "fps": 24.0,
+ "frames": 465,
+ "s": 19.375,
+ "audio_s": 19.4351,
+ "fin_previo": 465,
+ "voz_previa": true,
+ "cortes_previos": [
+  1,
+  225,
+  250,
+  394
+ ],
+ "scenedetect": [
+  207,
+  213,
+  225,
+  231,
+  250,
+  394,
+  404
+ ],
+ "muestreo": 117
+}

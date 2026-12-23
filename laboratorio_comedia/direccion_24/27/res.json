@@ -1,0 +1,31 @@
+{
+ "i": 27,
+ "id": "wfsyEaF1oPo",
+ "url": "https://www.youtube.com/shorts/wfsyEaF1oPo",
+ "canal": "UCoGDh1Xa3kUCpok24JN5DKA",
+ "titulo": "Cuando Tu Novio NO te Responde",
+ "dia": "20240506",
+ "sha256": "c87b0f8eb668130465dadd765b2945d584d073ed977beb929ec60c1f83614a07",
+ "w": 360,
+ "h": 640,
+ "fps": 24.0,
+ "frames": 573,
+ "s": 23.875,
+ "audio_s": 23.9398,
+ "fin_previo": 573,
+ "voz_previa": true,
+ "cortes_previos": [
+  263,
+  367,
+  491,
+  525
+ ],
+ "scenedetect": [
+  263,
+  362,
+  367,
+  491,
+  525
+ ],
+ "muestreo": 144
+}

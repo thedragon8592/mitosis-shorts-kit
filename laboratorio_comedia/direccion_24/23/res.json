@@ -1,0 +1,29 @@
+{
+ "i": 23,
+ "id": "Me7QhGJ3Hxs",
+ "url": "https://www.youtube.com/shorts/Me7QhGJ3Hxs",
+ "canal": "UCoGDh1Xa3kUCpok24JN5DKA",
+ "titulo": "Hombre con Dueña Sabe más Bueno",
+ "dia": "20260515",
+ "sha256": "daffa5c108a90198fb22c73a0caf4f06abb26afef41afe8375021427d3e55997",
+ "w": 360,
+ "h": 640,
+ "fps": 23.97602,
+ "frames": 980,
+ "s": 40.8742,
+ "audio_s": 40.9368,
+ "fin_previo": 937,
+ "voz_previa": true,
+ "cortes_previos": [
+  937,
+  945
+ ],
+ "scenedetect": [
+  665,
+  751,
+  763,
+  937,
+  942
+ ],
+ "muestreo": 245
+}

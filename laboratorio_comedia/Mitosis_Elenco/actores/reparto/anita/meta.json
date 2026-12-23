@@ -1,0 +1,103 @@
+{
+  "identidad": {
+    "id": "anita",
+    "modelo": "companera",
+    "rol": "escolar",
+    "voz": "anita",
+    "tipo": "escolar",
+    "look": "kid",
+    "peinado": "coleta",
+    "ropa": "casaca",
+    "escala": 0.5,
+    "bodyh": 1.64,
+    "bodyw": 0.56,
+    "headk": 1.06,
+    "cabello": "#723422",
+    "principal": "#f97098",
+    "secundario": "#943162",
+    "acento": "#ffd966",
+    "accesorios": [
+      "mochila",
+      "bolsillo"
+    ],
+    "rasgos": {
+      "chimuelo": false,
+      "stubble": false,
+      "freckles": false,
+      "glasses": false,
+      "lashes": true,
+      "ceja": -0.02,
+      "ojos": 1.16,
+      "blush": true,
+      "eye_dx": 0.035
+    }
+  },
+  "acabado": 3,
+  "huella": "5fe7bd43c600133616b81fd9e0c531e58fc0e10ad9b32fbc370470932ec18397",
+  "geom": {
+    "bw": 0.56,
+    "bh": 1.64,
+    "bx": 0,
+    "y0": 0.78,
+    "y1": 2.42,
+    "x0": -0.56,
+    "x1": 0.56,
+    "feet": 4.47,
+    "hips": [
+      0,
+      2.2199999999999998
+    ],
+    "neck": [
+      0.0,
+      0.78
+    ],
+    "shL": [
+      -0.41000000000000003,
+      1.1800000000000002
+    ],
+    "shR": [
+      0.41000000000000003,
+      1.1800000000000002
+    ],
+    "hipL": [
+      -0.28,
+      2.2199999999999998
+    ],
+    "hipR": [
+      0.3,
+      2.2199999999999998
+    ],
+    "headk": 1.06
+  },
+  "traje": {
+    "bodyx": 0,
+    "bodyh": 1.64,
+    "bodyw": 0.56,
+    "headk": 1.06,
+    "hair": "#723422",
+    "hat": null,
+    "hat_col": "#f97098",
+    "band": "#ffd966",
+    "shirt": "#f97098",
+    "moustache": null,
+    "beard": false,
+    "toothpick": false,
+    "chimuelo": false,
+    "stubble": false,
+    "freckles": false,
+    "glasses": false,
+    "lashes": true,
+    "ceja": -0.02,
+    "ojos": 1.16,
+    "blush": true,
+    "eye_dx": 0.035
+  },
+  "piezas": [
+    "head",
+    "body",
+    "backhair"
+  ],
+  "has_hat": false,
+  "has_tails": false,
+  "escala": 0.5
+}

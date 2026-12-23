@@ -1,0 +1,95 @@
+{
+  "identidad": {
+    "id": "ines",
+    "modelo": "companera",
+    "rol": "escolar",
+    "voz": null,
+    "tipo": "escolar",
+    "look": "kid",
+    "peinado": "coleta",
+    "ropa": "cardigan",
+    "escala": 0.5,
+    "bodyh": 1.64,
+    "bodyw": 0.56,
+    "headk": 1.06,
+    "cabello": "#3c2823",
+    "principal": "#125747",
+    "secundario": "#fffbee",
+    "acento": "#d4a940",
+    "accesorios": [],
+    "rasgos": {
+      "chimuelo": false,
+      "stubble": false,
+      "freckles": false,
+      "glasses": false,
+      "lashes": true,
+      "ceja": -0.02,
+      "ojos": 1.1
+    }
+  },
+  "huella": "044af368e7dd0485e24c19a2862ebcc54b9266e5f454c5b791c99acc000b0f34",
+  "geom": {
+    "bw": 0.56,
+    "bh": 1.64,
+    "bx": 0,
+    "y0": 0.78,
+    "y1": 2.42,
+    "x0": -0.56,
+    "x1": 0.56,
+    "feet": 4.47,
+    "hips": [
+      0,
+      2.2199999999999998
+    ],
+    "neck": [
+      0.0,
+      0.78
+    ],
+    "shL": [
+      -0.41000000000000003,
+      1.1800000000000002
+    ],
+    "shR": [
+      0.41000000000000003,
+      1.1800000000000002
+    ],
+    "hipL": [
+      -0.28,
+      2.2199999999999998
+    ],
+    "hipR": [
+      0.3,
+      2.2199999999999998
+    ],
+    "headk": 1.06
+  },
+  "traje": {
+    "bodyx": 0,
+    "bodyh": 1.64,
+    "bodyw": 0.56,
+    "headk": 1.06,
+    "hair": "#3c2823",
+    "hat": null,
+    "hat_col": "#125747",
+    "band": "#d4a940",
+    "shirt": "#125747",
+    "moustache": null,
+    "beard": false,
+    "toothpick": false,
+    "chimuelo": false,
+    "stubble": false,
+    "freckles": false,
+    "glasses": false,
+    "lashes": true,
+    "ceja": -0.02,
+    "ojos": 1.1
+  },
+  "piezas": [
+    "head",
+    "body",
+    "backhair"
+  ],
+  "has_hat": false,
+  "has_tails": false,
+  "escala": 0.5
+}

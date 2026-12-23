@@ -1,0 +1,4 @@
+interface:
+  display_name: "LO Comedia"
+  short_description: "Guiones de humor, remates y dirección vocal para Mitosis"
+  default_prompt: "Usa $lo-comedia para convertir una situación en un corto de humor de Mitosis y preparar el guion para grabar."

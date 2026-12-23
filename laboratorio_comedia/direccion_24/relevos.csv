@@ -1,0 +1,20 @@
+﻿n,fin_s,inicio_s,diferencia_ms,margen_por_borde_ms,lectura,db_mediana,contexto
+1,1.2,2.35,1150,60,intervalo,-33.6,Indicación → duda. Un golpe y respiración en medio.
+1,6.73,7.39,660,70,intervalo,-30.7,Cambio de trato → rectificación. Sonido de beso.
+4,8.74,10.46,1720,80,intervalo,-38.9,Respuesta breve → incredulidad compartida. Silla y mirada.
+5,18.94,19.2,260,90,intervalo,-21.3,Fin de la indicación → gracias. Música debajo.
+5,34.68,35.27,590,70,intervalo,-34.7,"Saludo de cliente → devolución, con movimiento del local."
+6,25.23,25.36,130,90,contacto o solape,-27.8,Primera amenaza → contraataque.
+6,29.0,29.1,100,90,contacto o solape,-30.9,Acusación → amenaza con el cuello como pista.
+8,12.18,14.17,1990,80,intervalo,-47.6,Precio → protesta. Se oye el zumbido de la habitación.
+8,15.71,15.81,100,90,contacto o solape,-21.7,Protesta truncada → justificación.
+8,16.48,16.58,100,100,contacto o solape,-16.4,Defensa → comentario de tercero.
+11,14.6,14.69,90,100,contacto o solape,-17.3,Consulta → prescripción.
+14,14.0,14.05,50,100,contacto o solape,-26.8,Pregunta en el mostrador → contestación entre el coro.
+15,7.15,7.24,90,70,contacto o solape,-27.8,Consigna → respuesta inmediata.
+17,11.66,11.79,130,90,contacto o solape,-21.6,Defensa → nueva pregunta.
+17,12.81,13.0,190,80,intervalo,-32.8,Pregunta → vacilación del invitado.
+17,14.62,14.9,280,90,intervalo,-42.2,Dato → reacción vocal.
+23,16.23,16.6,370,80,intervalo,-30.4,Excusa → propuesta desde el asiento vecino.
+23,17.97,18.34,370,100,intervalo,-26.5,Propuesta → aceptación con respiración.
+33,26.91,26.82,-90,120,contacto o solape,,Arranque de la explicación interceptado por el conductor. Cruce probable.

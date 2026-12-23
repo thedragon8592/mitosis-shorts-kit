@@ -1,0 +1,99 @@
+{
+  "identidad": {
+    "id": "lucho",
+    "modelo": "policia",
+    "rol": "adulto",
+    "voz": "lucho",
+    "tipo": "adulto",
+    "look": "cop",
+    "peinado": "corto",
+    "ropa": "casual",
+    "escala": 0.65,
+    "bodyh": 2.12,
+    "bodyw": 0.61,
+    "headk": 1,
+    "cabello": "#251f32",
+    "principal": "#018e7c",
+    "secundario": "#123d49",
+    "acento": "#fff077",
+    "accesorios": [
+      "bolsillo"
+    ],
+    "rasgos": {
+      "chimuelo": false,
+      "stubble": false,
+      "freckles": false,
+      "glasses": "square",
+      "lashes": false,
+      "ceja": -0.042,
+      "ojos": 0.92,
+      "eye_dx": 0.044
+    }
+  },
+  "acabado": 3,
+  "huella": "884193de84f680a47f8090190216c27a831aa4ff38c13786655f314c73fec1ab",
+  "geom": {
+    "bw": 0.61,
+    "bh": 2.12,
+    "bx": 0,
+    "y0": 0.78,
+    "y1": 2.9000000000000004,
+    "x0": -0.61,
+    "x1": 0.61,
+    "feet": 4.95,
+    "hips": [
+      0,
+      2.7
+    ],
+    "neck": [
+      0.0,
+      0.78
+    ],
+    "shL": [
+      -0.45999999999999996,
+      1.1800000000000002
+    ],
+    "shR": [
+      0.45999999999999996,
+      1.1800000000000002
+    ],
+    "hipL": [
+      -0.28,
+      2.7
+    ],
+    "hipR": [
+      0.3,
+      2.7
+    ],
+    "headk": 1
+  },
+  "traje": {
+    "bodyx": 0,
+    "bodyh": 2.12,
+    "bodyw": 0.61,
+    "headk": 1,
+    "hair": "#251f32",
+    "hat": null,
+    "hat_col": "#018e7c",
+    "band": "#fff077",
+    "shirt": "#018e7c",
+    "moustache": null,
+    "beard": false,
+    "toothpick": false,
+    "chimuelo": false,
+    "stubble": false,
+    "freckles": false,
+    "glasses": "square",
+    "lashes": false,
+    "ceja": -0.042,
+    "ojos": 0.92,
+    "eye_dx": 0.044
+  },
+  "piezas": [
+    "head",
+    "body"
+  ],
+  "has_hat": false,
+  "has_tails": false,
+  "escala": 0.65
+}

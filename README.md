@@ -1,5 +1,25 @@
 # Mitosis Shorts Kit (`lo-shorts`)
 
+**Versión 2.2 · Actuación y continuidad** · [Descargar el kit completo](https://github.com/thedragon8592/mitosis-shorts-kit/releases/latest/download/Mitosis-2.2.zip) · [Contexto para otro chat](CONTEXT.md) · [Ver el ejemplo de 5,2 segundos](videos_finales/35_la_risa/Que-nadie-se-ria.mp4)
+
+![Nicolás intenta que no se le escape la risa](produccion_mitosis/la_risa/v01/claves.png)
+
+### Para retomar la producción
+
+Descarga y descomprime la carpeta completa. Ábrela en tu editor o en Codex. Si acabas de instalar el proyecto, ejecuta una vez `python -B instalar_y_verificar.py` con los requisitos de abajo. Si el chat tiene acceso a esa carpeta, pega este mensaje.
+
+> Lee CONTEXT.md y AGENTS.md. Abre la guía de actuación realista y la lámina del elenco. Conserva la identidad de Mitosis, usa la puesta de «Que nadie se ría» como referencia y retoma únicamente la fase que te pida. Las versiones anteriores quedan intactas.
+
+| Qué necesitas | Dónde entrar |
+| --- | --- |
+| Dirección de actuación, foco, luz y reacción | [Guía de la toma](.agents/skills/lo-shorts/references/actuacion-realista.md) y [fuentes de la escena](produccion_mitosis/la_risa/v01/ep) |
+| Personajes | [Elenco](laboratorio_comedia/Mitosis_Elenco/Elenco.png), [fichas](laboratorio_comedia/Mitosis_Elenco/identidades.json) y [continuidad](README/03_identidad_creativa_y_audio/continuidad_mitosis.md) |
+| Guion y puesta | [Tres investigaciones](laboratorio_comedia/direccion_24/investigaciones/README.md), [24 casos](laboratorio_comedia/direccion_24/Fichas.md), [lo-comedia](.agents/skills/lo-comedia/SKILL.md) y [lo-direccion](.agents/skills/lo-direccion/SKILL.md) |
+| Estudio en vivo | [Probar y verificar la toma](PRUEBAS.md) y [abrir las mediciones tras descargar](laboratorio_comedia/direccion_24/Ver-estudio.html) |
+
+La voz de la profesora en el ejemplo es provisional. La [ficha de sonidos](produccion_mitosis/la_risa/v01/sonido/fuentes.json) identifica la risa y los ambientes. Las referencias audiovisuales de terceros se abren en sus canales. Mantén las carpetas juntas para que funcionen los ejemplos y las rutas de las tres skills.
+
+
 Espacio de trabajo completo y listo para abrir en **Antigravity Pro** para producir YouTube Shorts animados **2D + 3D en Three.js** (sin Blender ni PC de gama alta) para los dos canales gemelos **Mitosis (English)** y **Mitosis (Español)**.
 
 Incluye la skill unificada **`lo-shorts`** (con sus `865` archivos originales verificados por SHA-256 e intactos mediante `.gitattributes`), las **versiones exactas del motor 3D**, un **instalador y verificador automático**, todas las **lecciones aprendidas** y el **código funcional** de las dos réplicas 1:1 (*Jarrón del Dragón* y *Tren del Cañón y Puente*).
@@ -47,7 +67,7 @@ Tu agente leerá todas las reglas, ejecutará `python -B instalar_y_verificar.py
 | Ruta | Contenido |
 | :--- | :--- |
 | `.agents/skills/lo-shorts/` | Skill completa (6 motores integrados, Rick’s Clips Checker, `integrar.py` portable Windows/Mac/Linux, `comprobar.py` corregido para tomas únicas, y `references/replicas-rick.md` con la guía de 10 pasos) |
-| `AGENTS.md` y `GEMINI.md` | Reglas automáticas de **Mitosis** (voz obligatoria en Google AI Studio TTS, actuación silenciosa, subtítulos carbón `#1a1822`, QA obligatorio) |
+| `AGENTS.md` y `GEMINI.md` | Reglas automáticas de **Mitosis** (dirección por actor en Google AI Studio o ElevenLabs, actuación silenciosa, subtítulos carbón `#1a1822`, QA obligatorio) |
 | `kit_v6_prueba/package.json` | Versiones exactas fijadas: `three 0.187.0`, `postprocessing 6.39.6`, `esbuild 0.28.1` |
 | `instalar_y_verificar.py` | Instalador y prueba automática de render de 2 cuadros (`MITOSIS_SETUP_OK`) |
 | `kit_v6_prueba/src/videos/29_copia_ricks_jarron/` | Código completo + tarjetas 2D + tiempos de subtítulos de la réplica 1:1 del **Jarrón del Dragón** (interior multipunto + fundido de 7 cuadros) |

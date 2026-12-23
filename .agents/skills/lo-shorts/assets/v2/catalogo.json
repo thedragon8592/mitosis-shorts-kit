@@ -1,0 +1,344 @@
+{
+  "escolar": {
+    "tipo": "escolar",
+    "look": "kid",
+    "peinado": "juvenil",
+    "ropa": "polera",
+    "escala": 0.52,
+    "bodyh": 1.65,
+    "bodyw": 0.55,
+    "headk": 1.07,
+    "cabello": "#3b2618",
+    "principal": "#2589ed",
+    "secundario": "#153657",
+    "acento": "#ffc243",
+    "accesorios": [
+      "mochila"
+    ],
+    "rasgos": {
+      "freckles": true,
+      "ceja": 0.012,
+      "ojos": 1.12
+    }
+  },
+  "companera": {
+    "tipo": "escolar",
+    "look": "kid",
+    "peinado": "coleta",
+    "ropa": "casaca",
+    "escala": 0.5,
+    "bodyh": 1.64,
+    "bodyw": 0.56,
+    "headk": 1.06,
+    "cabello": "#4b292b",
+    "principal": "#e84758",
+    "secundario": "#fff1ce",
+    "acento": "#2dc5bd",
+    "accesorios": [
+      "mochila",
+      "bolsillo"
+    ],
+    "rasgos": {
+      "lashes": true,
+      "ceja": -0.02,
+      "ojos": 1.1
+    }
+  },
+  "uniforme": {
+    "tipo": "escolar",
+    "look": "kid",
+    "peinado": "corto",
+    "ropa": "uniforme",
+    "escala": 0.53,
+    "bodyh": 1.68,
+    "bodyw": 0.54,
+    "headk": 1.05,
+    "cabello": "#2e1c23",
+    "principal": "#f8f6eb",
+    "secundario": "#244b92",
+    "acento": "#ef5355",
+    "accesorios": [
+      "insignia",
+      "corbata"
+    ],
+    "rasgos": {
+      "ceja": 0.029,
+      "ojos": 1.02
+    }
+  },
+  "gorra": {
+    "tipo": "escolar",
+    "look": "kid",
+    "peinado": "juvenil",
+    "ropa": "casaca",
+    "escala": 0.51,
+    "bodyh": 1.66,
+    "bodyw": 0.57,
+    "headk": 1.06,
+    "cabello": "#4a2719",
+    "principal": "#fca630",
+    "secundario": "#285679",
+    "acento": "#e84132",
+    "accesorios": [
+      "gorra",
+      "bolsillo"
+    ],
+    "rasgos": {
+      "ceja": -0.041,
+      "ojos": 1.07
+    }
+  },
+  "profesora": {
+    "tipo": "profesora",
+    "look": "woman",
+    "peinado": "bob",
+    "ropa": "bata",
+    "escala": 0.64,
+    "bodyh": 2.08,
+    "bodyw": 0.57,
+    "headk": 1,
+    "cabello": "#5a261b",
+    "principal": "#fffbef",
+    "secundario": "#097c83",
+    "acento": "#f15545",
+    "accesorios": [
+      "credencial",
+      "boligrafos"
+    ],
+    "rasgos": {
+      "lashes": true,
+      "glasses": "round",
+      "ceja": 0.012,
+      "ojos": 0.98
+    }
+  },
+  "docente": {
+    "tipo": "profesora",
+    "look": "woman",
+    "peinado": "mono",
+    "ropa": "cardigan",
+    "escala": 0.63,
+    "bodyh": 2.11,
+    "bodyw": 0.59,
+    "headk": 1,
+    "cabello": "#302131",
+    "principal": "#9d3074",
+    "secundario": "#f9e1be",
+    "acento": "#ffbf3a",
+    "accesorios": [
+      "collar",
+      "bolsillo"
+    ],
+    "rasgos": {
+      "lashes": true,
+      "ceja": -0.014,
+      "ojos": 1.03
+    }
+  },
+  "joven": {
+    "tipo": "joven",
+    "look": "youngwoman",
+    "peinado": "largo",
+    "ropa": "blusa",
+    "escala": 0.6,
+    "bodyh": 2.02,
+    "bodyw": 0.55,
+    "headk": 1,
+    "cabello": "#a0461d",
+    "principal": "#10a195",
+    "secundario": "#244572",
+    "acento": "#ffd66e",
+    "accesorios": [
+      "collar"
+    ],
+    "rasgos": {
+      "lashes": true,
+      "ceja": 0.023,
+      "ojos": 1.09
+    }
+  },
+  "vestido": {
+    "tipo": "joven",
+    "look": "youngwoman",
+    "peinado": "bob",
+    "ropa": "vestido",
+    "escala": 0.61,
+    "bodyh": 2.12,
+    "bodyw": 0.58,
+    "headk": 1,
+    "cabello": "#2a1a22",
+    "principal": "#dd374d",
+    "secundario": "#fce4d3",
+    "acento": "#ffbb41",
+    "accesorios": [
+      "collar"
+    ],
+    "rasgos": {
+      "lashes": true,
+      "ceja": -0.032,
+      "ojos": 1.12
+    }
+  },
+  "cientifica": {
+    "tipo": "adulto",
+    "look": "woman",
+    "peinado": "coleta",
+    "ropa": "bata",
+    "escala": 0.64,
+    "bodyh": 2.06,
+    "bodyw": 0.57,
+    "headk": 1,
+    "cabello": "#42263a",
+    "principal": "#e6f4ff",
+    "secundario": "#5c37ac",
+    "acento": "#ff8d27",
+    "accesorios": [
+      "credencial",
+      "boligrafos"
+    ],
+    "rasgos": {
+      "lashes": true,
+      "glasses": "square",
+      "ceja": -0.017,
+      "ojos": 1
+    }
+  },
+  "cientifico": {
+    "tipo": "adulto",
+    "look": "man",
+    "peinado": "corto",
+    "ropa": "bata",
+    "escala": 0.65,
+    "bodyh": 2.14,
+    "bodyw": 0.6,
+    "headk": 1,
+    "cabello": "#5b483c",
+    "principal": "#f2f8ff",
+    "secundario": "#096b86",
+    "acento": "#ef6548",
+    "accesorios": [
+      "boligrafos",
+      "credencial"
+    ],
+    "rasgos": {
+      "glasses": "round",
+      "ceja": 0.023,
+      "ojos": 0.94
+    }
+  },
+  "papa": {
+    "tipo": "adulto",
+    "look": "man",
+    "peinado": "corto",
+    "ropa": "casual",
+    "escala": 0.64,
+    "bodyh": 2.08,
+    "bodyw": 0.66,
+    "headk": 1,
+    "cabello": "#432615",
+    "principal": "#156a86",
+    "secundario": "#e8cd9c",
+    "acento": "#fc9941",
+    "accesorios": [
+      "bolsillo"
+    ],
+    "rasgos": {
+      "stubble": true,
+      "ceja": -0.028,
+      "ojos": 1.06
+    }
+  },
+  "policia": {
+    "tipo": "adulto",
+    "look": "cop",
+    "peinado": "corto",
+    "ropa": "policia",
+    "escala": 0.65,
+    "bodyh": 2.12,
+    "bodyw": 0.61,
+    "headk": 1,
+    "cabello": "#242031",
+    "principal": "#29547a",
+    "secundario": "#173354",
+    "acento": "#ffd360",
+    "accesorios": [
+      "placa",
+      "gorra",
+      "bolsillo"
+    ],
+    "rasgos": {
+      "ceja": 0.034,
+      "ojos": 0.96
+    }
+  },
+  "fbi": {
+    "tipo": "adulto",
+    "look": "cop",
+    "peinado": "corto",
+    "ropa": "fbi",
+    "escala": 0.66,
+    "bodyh": 2.12,
+    "bodyw": 0.65,
+    "headk": 1,
+    "cabello": "#261a21",
+    "principal": "#253353",
+    "secundario": "#5583af",
+    "acento": "#ffcc3b",
+    "accesorios": [
+      "gorra",
+      "placa",
+      "auricular"
+    ],
+    "rasgos": {
+      "glasses": "dark",
+      "ceja": 0.012,
+      "ojos": 0.92
+    }
+  },
+  "guardaespaldas": {
+    "tipo": "adulto",
+    "look": "man",
+    "peinado": "corto",
+    "ropa": "traje",
+    "escala": 0.7,
+    "bodyh": 2.18,
+    "bodyw": 0.79,
+    "headk": 0.98,
+    "cabello": "#31222a",
+    "principal": "#253147",
+    "secundario": "#f0f6fa",
+    "acento": "#d33646",
+    "accesorios": [
+      "auricular",
+      "corbata"
+    ],
+    "rasgos": {
+      "glasses": "dark",
+      "ceja": -0.02,
+      "ojos": 0.89
+    }
+  },
+  "director": {
+    "tipo": "adulto",
+    "look": "man",
+    "peinado": "corto",
+    "ropa": "traje",
+    "escala": 0.65,
+    "bodyh": 2.24,
+    "bodyw": 0.48,
+    "headk": 1,
+    "cabello": "#756354",
+    "principal": "#543752",
+    "secundario": "#fdf3dc",
+    "acento": "#ffa229",
+    "accesorios": [
+      "corbata",
+      "insignia"
+    ],
+    "rasgos": {
+      "glasses": "square",
+      "ceja": 0.038,
+      "ojos": 0.94
+    }
+  }
+}

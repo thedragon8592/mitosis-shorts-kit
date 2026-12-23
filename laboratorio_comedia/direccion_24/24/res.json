@@ -1,0 +1,41 @@
+{
+ "i": 24,
+ "id": "SOG5J0V0qd4",
+ "url": "https://www.youtube.com/shorts/SOG5J0V0qd4",
+ "canal": "UCoGDh1Xa3kUCpok24JN5DKA",
+ "titulo": "Si el mundo se termina primero una foto 🤳",
+ "dia": "20231209",
+ "sha256": "a574f9dc1e397961052f8d929e76ef25799e4ebc8f5fcfefcbe27d1189fcd844",
+ "w": 360,
+ "h": 640,
+ "fps": 30.00151,
+ "frames": 398,
+ "s": 13.266,
+ "audio_s": 13.293,
+ "fin_previo": 328,
+ "voz_previa": false,
+ "cortes_previos": [
+  105,
+  144,
+  215,
+  259,
+  287,
+  328
+ ],
+ "scenedetect": [
+  42,
+  105,
+  111,
+  124,
+  130,
+  134,
+  144,
+  197,
+  204,
+  215,
+  225,
+  295,
+  328
+ ],
+ "muestreo": 80
+}

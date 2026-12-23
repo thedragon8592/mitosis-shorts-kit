@@ -1,0 +1,219 @@
+{
+  "titulo": "No le escribas (2:17 AM)",
+  "duracion": 50,
+  "palabras": 161,
+  "turnos": 13,
+  "ppm_global": 193.2,
+  "reparto": {
+    "Lucas": 81,
+    "Andrés": 56,
+    "Valentina": 24
+  },
+  "bloques": [
+    {
+      "nombre": "El pulgar",
+      "desde": 0,
+      "fin": 2,
+      "reserva": 0,
+      "util": 2,
+      "n": 0,
+      "voces": [],
+      "ppm": 0.0,
+      "nota": "Vale y el borrador bastan para plantear el peligro. El dedo debe dejar libre el botón."
+    },
+    {
+      "nombre": "La entrada",
+      "desde": 2,
+      "fin": 4,
+      "reserva": 0,
+      "util": 2,
+      "n": 6,
+      "voces": [
+        {
+          "id": "Lucas",
+          "n": 6
+        }
+      ],
+      "ppm": 180.0,
+      "nota": "Lucas quiere frenar el dedo sin asustar a Andrés. Dejar que el aire se le acabe al final."
+    },
+    {
+      "nombre": "La defensa",
+      "desde": 4,
+      "fin": 7,
+      "reserva": 0,
+      "util": 3,
+      "n": 13,
+      "voces": [
+        {
+          "id": "Andrés",
+          "n": 13
+        }
+      ],
+      "ppm": 260.0,
+      "nota": "Andrés protege el teléfono antes de buscarle los ojos."
+    },
+    {
+      "nombre": "La orden",
+      "desde": 7,
+      "fin": 11,
+      "reserva": 0,
+      "util": 4,
+      "n": 10,
+      "voces": [
+        {
+          "id": "Lucas",
+          "n": 10
+        }
+      ],
+      "ppm": 150.0,
+      "nota": "El nombre del servicio sale como una prueba que ya han discutido. La última instrucción va más baja."
+    },
+    {
+      "nombre": "El cargador",
+      "desde": 11,
+      "fin": 15,
+      "reserva": 0,
+      "util": 4,
+      "n": 14,
+      "voces": [
+        {
+          "id": "Andrés",
+          "n": 7
+        },
+        {
+          "id": "Lucas",
+          "n": 7
+        }
+      ],
+      "ppm": 210.0,
+      "nota": "Que el público pueda encontrar el cable un instante antes que Andrés. La punta conectada al equipo lo identifica mejor que un enchufe suelto."
+    },
+    {
+      "nombre": "El perro",
+      "desde": 15,
+      "fin": 20,
+      "reserva": 0,
+      "util": 5,
+      "n": 20,
+      "voces": [
+        {
+          "id": "Andrés",
+          "n": 10
+        },
+        {
+          "id": "Lucas",
+          "n": 10
+        }
+      ],
+      "ppm": 240.0,
+      "nota": "Lucas conoce esa historia demasiado bien. Una mirada que se le escapa basta."
+    },
+    {
+      "nombre": "La amenaza",
+      "desde": 20,
+      "fin": 26,
+      "reserva": 0,
+      "util": 6,
+      "n": 32,
+      "voces": [
+        {
+          "id": "Andrés",
+          "n": 19
+        },
+        {
+          "id": "Lucas",
+          "n": 13
+        }
+      ],
+      "ppm": 320.0,
+      "nota": "Dos voces, una amenaza lenta y una caída de rodillas. Probar primero este bloque a oído. Con texto en pantalla hay que justificar el paso del botón de enviar al micrófono."
+    },
+    {
+      "nombre": "La reconciliación",
+      "desde": 26,
+      "fin": 34,
+      "reserva": 0.4,
+      "util": 7.6,
+      "n": 26,
+      "voces": [
+        {
+          "id": "Lucas",
+          "n": 26
+        }
+      ],
+      "ppm": 205.26,
+      "nota": "Lucas afloja la mano antes de acercarse. Sostener la mirada cuesta tiempo. La pausa de 0,4 s viene escrita en la propuesta."
+    },
+    {
+      "nombre": "La entrega",
+      "desde": 34,
+      "fin": 38,
+      "reserva": 0,
+      "util": 4,
+      "n": 7,
+      "voces": [
+        {
+          "id": "Andrés",
+          "n": 7
+        }
+      ],
+      "ppm": 105.0,
+      "nota": "La voz se afloja. Andrés entrega el aparato al terminar de confiar en Lucas. Conservar la posición de la mano al cortar."
+    },
+    {
+      "nombre": "Dos teléfonos",
+      "desde": 38,
+      "fin": 41,
+      "reserva": 0,
+      "util": 3,
+      "n": 0,
+      "voces": [],
+      "ppm": 0.0,
+      "nota": "El de Andrés queda a la vista en la mesa, apagado. Suena el de Lucas en el bolsillo. Cortar el piano con el aviso."
+    },
+    {
+      "nombre": "La nota de Valentina",
+      "desde": 41,
+      "fin": 46,
+      "reserva": 0,
+      "util": 5,
+      "n": 24,
+      "voces": [
+        {
+          "id": "Valentina",
+          "n": 24
+        }
+      ],
+      "ppm": 288.0,
+      "nota": "Sin burla marcada. Habla desde el otro cuarto, preocupada por la pizza. Mantener la cara de Andrés a la vista mientras reconoce a quién escucha."
+    },
+    {
+      "nombre": "La despedida",
+      "desde": 46,
+      "fin": 49,
+      "reserva": 0,
+      "util": 3,
+      "n": 9,
+      "voces": [
+        {
+          "id": "Lucas",
+          "n": 9
+        }
+      ],
+      "ppm": 180.0,
+      "nota": "Separar el mensaje de la despedida con el gesto de soltar el micrófono. Lucas puede seguir sonando considerado."
+    },
+    {
+      "nombre": "La puerta",
+      "desde": 49,
+      "fin": 50,
+      "reserva": 0,
+      "util": 1,
+      "n": 0,
+      "voces": [],
+      "ppm": 0.0,
+      "nota": "Comparar el golpe de la puerta por sí solo con la versión reforzada. Ver si se entiende la mano de Andrés todavía suspendida."
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "identidad": {
+    "id": "eva",
+    "modelo": "vestido",
+    "rol": "joven",
+    "voz": "eva",
+    "tipo": "joven",
+    "look": "youngwoman",
+    "peinado": "bob",
+    "ropa": "vestido",
+    "escala": 0.61,
+    "bodyh": 2.12,
+    "bodyw": 0.58,
+    "headk": 1,
+    "cabello": "#20253e",
+    "principal": "#ffc132",
+    "secundario": "#e76527",
+    "acento": "#22c9b8",
+    "accesorios": [
+      "collar"
+    ],
+    "rasgos": {
+      "chimuelo": false,
+      "stubble": false,
+      "freckles": true,
+      "glasses": "square",
+      "lashes": true,
+      "ceja": 0.026,
+      "ojos": 1.04
+    }
+  },
+  "acabado": 3,
+  "huella": "5ed1907039f0e3e0fb74c160f39a96a927c9ce81cc93d33e0cfd221fcff35917",
+  "geom": {
+    "bw": 0.58,
+    "bh": 2.12,
+    "bx": 0,
+    "y0": 0.78,
+    "y1": 2.9000000000000004,
+    "x0": -0.58,
+    "x1": 0.58,
+    "feet": 4.95,
+    "hips": [
+      0,
+      2.7
+    ],
+    "neck": [
+      0.0,
+      0.78
+    ],
+    "shL": [
+      -0.42999999999999994,
+      1.1800000000000002
+    ],
+    "shR": [
+      0.42999999999999994,
+      1.1800000000000002
+    ],
+    "hipL": [
+      -0.28,
+      2.7
+    ],
+    "hipR": [
+      0.3,
+      2.7
+    ],
+    "headk": 1
+  },
+  "traje": {
+    "bodyx": 0,
+    "bodyh": 2.12,
+    "bodyw": 0.58,
+    "headk": 1,
+    "hair": "#20253e",
+    "hat": null,
+    "hat_col": "#ffc132",
+    "band": "#22c9b8",
+    "shirt": "#ffc132",
+    "moustache": null,
+    "beard": false,
+    "toothpick": false,
+    "chimuelo": false,
+    "stubble": false,
+    "freckles": true,
+    "glasses": "square",
+    "lashes": true,
+    "ceja": 0.026,
+    "ojos": 1.04
+  },
+  "piezas": [
+    "head",
+    "body",
+    "backhair"
+  ],
+  "has_hat": false,
+  "has_tails": false,
+  "escala": 0.61
+}

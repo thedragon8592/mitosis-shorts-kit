@@ -1,0 +1,101 @@
+{
+  "identidad": {
+    "id": "nico",
+    "modelo": "papa",
+    "rol": "adulto",
+    "voz": "nico",
+    "tipo": "adulto",
+    "look": "man",
+    "peinado": "corto",
+    "ropa": "casaca",
+    "escala": 0.64,
+    "bodyh": 2.08,
+    "bodyw": 0.66,
+    "headk": 1,
+    "cabello": "#a14224",
+    "principal": "#643bc6",
+    "secundario": "#2b215b",
+    "acento": "#ffe882",
+    "accesorios": [
+      "bolsillo",
+      "gorra"
+    ],
+    "rasgos": {
+      "chimuelo": false,
+      "stubble": false,
+      "freckles": true,
+      "glasses": false,
+      "lashes": false,
+      "ceja": 0.045,
+      "ojos": 1.08,
+      "eye_dx": -0.033
+    }
+  },
+  "acabado": 3,
+  "huella": "36af056629b3f05dfc4a66f287f195b597baeb2a60dd619ca958d9ed05fa743a",
+  "geom": {
+    "bw": 0.66,
+    "bh": 2.08,
+    "bx": 0,
+    "y0": 0.78,
+    "y1": 2.8600000000000003,
+    "x0": -0.66,
+    "x1": 0.66,
+    "feet": 4.91,
+    "hips": [
+      0,
+      2.66
+    ],
+    "neck": [
+      0.0,
+      0.78
+    ],
+    "shL": [
+      -0.51,
+      1.1800000000000002
+    ],
+    "shR": [
+      0.51,
+      1.1800000000000002
+    ],
+    "hipL": [
+      -0.28,
+      2.66
+    ],
+    "hipR": [
+      0.3,
+      2.66
+    ],
+    "headk": 1
+  },
+  "traje": {
+    "bodyx": 0,
+    "bodyh": 2.08,
+    "bodyw": 0.66,
+    "headk": 1,
+    "hair": "#a14224",
+    "hat": "cap",
+    "hat_col": "#643bc6",
+    "band": "#ffe882",
+    "shirt": "#643bc6",
+    "moustache": null,
+    "beard": false,
+    "toothpick": false,
+    "chimuelo": false,
+    "stubble": false,
+    "freckles": true,
+    "glasses": false,
+    "lashes": false,
+    "ceja": 0.045,
+    "ojos": 1.08,
+    "eye_dx": -0.033
+  },
+  "piezas": [
+    "head",
+    "body",
+    "hat"
+  ],
+  "has_hat": true,
+  "has_tails": false,
+  "escala": 0.64
+}

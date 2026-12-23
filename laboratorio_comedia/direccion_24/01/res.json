@@ -1,0 +1,26 @@
+{
+ "i": 1,
+ "id": "lll4CHR99pM",
+ "url": "https://www.youtube.com/shorts/lll4CHR99pM",
+ "canal": "UCoGDh1Xa3kUCpok24JN5DKA",
+ "titulo": "Cosas que no quisiera que me pasen nunca 🙅🏻: casarme obligado 😬 #enchufetv",
+ "dia": "20240102",
+ "sha256": "76dbc761324ce73c4216400a4f99136e5d8886ebec0c4fa47834dad0bed3ada2",
+ "w": 360,
+ "h": 640,
+ "fps": 29.903,
+ "frames": 293,
+ "s": 9.7983,
+ "audio_s": 9.8453,
+ "fin_previo": 293,
+ "voz_previa": true,
+ "cortes_previos": [
+  92,
+  118
+ ],
+ "scenedetect": [
+  92,
+  118
+ ],
+ "muestreo": 59
+}

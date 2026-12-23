@@ -1,0 +1,271 @@
+{
+  "fichas": [
+    {
+      "id": "juanito",
+      "modelo": "escolar",
+      "rol": "escolar",
+      "voz": "juanito",
+      "aspecto": {
+        "principal": "#2f8df0",
+        "rasgos": {
+          "blush": true
+        }
+      }
+    },
+    {
+      "id": "vendedor",
+      "modelo": "papa",
+      "voz": "vendedor",
+      "rol": "adulto",
+      "aspecto": {
+        "principal": "#f27730",
+        "secundario": "#a62d37",
+        "acento": "#ffe493",
+        "cabello": "#402328",
+        "accesorios": [
+          "bolsillo"
+        ],
+        "rasgos": {
+          "stubble": true
+        }
+      }
+    },
+    {
+      "id": "profesora",
+      "modelo": "profesora",
+      "rol": "profesora",
+      "voz": "profesora",
+      "aspecto": {
+        "principal": "#f4f6fa",
+        "secundario": "#1f7a7a"
+      }
+    },
+    {
+      "id": "vera",
+      "modelo": "joven",
+      "voz": "vera",
+      "aspecto": {
+        "principal": "#ef4051",
+        "secundario": "#812347",
+        "acento": "#ffd03c",
+        "cabello": "#342036",
+        "peinado": "coleta",
+        "accesorios": [
+          "collar"
+        ],
+        "rasgos": {
+          "ceja": -0.038,
+          "eye_dx": 0.028,
+          "ojos": 1.08
+        }
+      }
+    },
+    {
+      "id": "nico",
+      "modelo": "papa",
+      "voz": "nico",
+      "aspecto": {
+        "principal": "#643bc6",
+        "secundario": "#2b215b",
+        "acento": "#ffe882",
+        "cabello": "#a14224",
+        "peinado": "corto",
+        "ropa": "casaca",
+        "accesorios": [
+          "bolsillo",
+          "gorra"
+        ],
+        "rasgos": {
+          "stubble": false,
+          "ceja": 0.045,
+          "ojos": 1.08,
+          "eye_dx": -0.033,
+          "freckles": true
+        }
+      }
+    },
+    {
+      "id": "lucho",
+      "modelo": "policia",
+      "voz": "lucho",
+      "aspecto": {
+        "principal": "#018e7c",
+        "secundario": "#123d49",
+        "acento": "#fff077",
+        "cabello": "#251f32",
+        "ropa": "casual",
+        "accesorios": [
+          "bolsillo"
+        ],
+        "rasgos": {
+          "glasses": "square",
+          "ceja": -0.042,
+          "ojos": 0.92,
+          "eye_dx": 0.044
+        }
+      }
+    },
+    {
+      "id": "socio",
+      "modelo": "uniforme",
+      "voz": "socio",
+      "rol": "escolar",
+      "aspecto": {
+        "rasgos": {
+          "glasses": "round"
+        },
+        "principal": "#52bf96"
+      }
+    },
+    {
+      "id": "anita",
+      "modelo": "companera",
+      "voz": "anita",
+      "aspecto": {
+        "principal": "#f97098",
+        "secundario": "#943162",
+        "acento": "#ffd966",
+        "cabello": "#723422",
+        "rasgos": {
+          "blush": true,
+          "eye_dx": 0.035,
+          "ojos": 1.16
+        }
+      }
+    },
+    {
+      "id": "patricia",
+      "modelo": "cientifica",
+      "voz": "patricia",
+      "aspecto": {
+        "principal": "#128ac7",
+        "secundario": "#254675",
+        "acento": "#ffe69d",
+        "cabello": "#532130",
+        "peinado": "largo",
+        "ropa": "blusa",
+        "accesorios": [
+          "collar"
+        ],
+        "rasgos": {
+          "glasses": false,
+          "ceja": -0.06,
+          "eye_dx": 0.035
+        }
+      }
+    },
+    {
+      "id": "tere",
+      "modelo": "docente",
+      "voz": "tere",
+      "aspecto": {
+        "principal": "#a056b3",
+        "secundario": "#5e286c",
+        "acento": "#ffdb7b",
+        "cabello": "#a4a0ad",
+        "rasgos": {
+          "glasses": "round",
+          "blush": true,
+          "ojos": 0.86,
+          "eye_dx": 0.024
+        }
+      }
+    },
+    {
+      "id": "eva",
+      "modelo": "vestido",
+      "voz": "eva",
+      "aspecto": {
+        "principal": "#ffc132",
+        "secundario": "#e76527",
+        "acento": "#22c9b8",
+        "cabello": "#20253e",
+        "peinado": "bob",
+        "rasgos": {
+          "glasses": "square",
+          "ojos": 1.04,
+          "freckles": true,
+          "ceja": 0.026
+        }
+      }
+    },
+    {
+      "id": "tito",
+      "modelo": "director",
+      "voz": "tito",
+      "aspecto": {
+        "principal": "#1f536b",
+        "secundario": "#142f4e",
+        "acento": "#ff923d",
+        "cabello": "#a4a7b7",
+        "ropa": "cardigan",
+        "accesorios": [
+          "bolsillo"
+        ],
+        "rasgos": {
+          "ceja": 0.056,
+          "ojos": 0.86,
+          "eye_dx": -0.03
+        }
+      }
+    }
+  ],
+  "archivos": {
+    "elenco.js": "9e860aee2ecfd385cfa066642b35ed17ecb46c651935823868f4bc841d71f579",
+    "juanito/cards.js": "3f05e5898773c295da9fee9c33f54862797d9117d4133d5411dab9cb8e4e45f4",
+    "juanito/meta.json": "5c3b7bab7910b382786a246e5e356965017a97ceb0c08ede66f98ac4ac986458",
+    "juanito/cards/head.png": "d40090f4fa89a77b73e9da289e4ce880798c772710fc337da4b3727f09894351",
+    "juanito/cards/body.png": "b148d974b7285cd10b7ad17cc93dd6a5ba220c0cf36f8d6ab91f3b6c712bea89",
+    "vendedor/cards.js": "3205421f99494e985c5c2f5f3eddb6bb0f480f6880fb94b48f48d147cfb7e2e7",
+    "vendedor/meta.json": "ca878a96c5ea54ebba8953b266a221d5074787f108eeee26a547b0b930459491",
+    "vendedor/cards/head.png": "dc305c15fe228997662323f1b635657264bc29b7eef7af89b46983be41a6d9dc",
+    "vendedor/cards/body.png": "1dbfafee542d4566d0038bfbf8da86c733db71d3aa5fa811d738c0740369a673",
+    "profesora/cards.js": "b4679e41458460a8a107e590e7f675888b3003a274481c09592d35429ce119a5",
+    "profesora/meta.json": "f35f12141eb0b3d38053f5e187f698ccbac8081643de4f55dc4d575b65adf420",
+    "profesora/cards/head.png": "ec1000739686da85f39e85ecbe384e427608226f310644484dd3202ce5f9b626",
+    "profesora/cards/body.png": "ae28fa52ec679b648588fd5ca2025e596bc05aab47306f1d68a1a6cab0a26e5d",
+    "profesora/cards/backhair.png": "250554548d321fa738225b907f5c4eda26f85ffa6a4691a290fb37004d963af2",
+    "vera/cards.js": "a76d9fda277668c42b3e58e957fbdca33804cdf3d274ca5447f8f0e69351bc3a",
+    "vera/meta.json": "2402794ebd6dd94f38848f701135d5845b6ea18c8ce1070d862d9061b90ee876",
+    "vera/cards/head.png": "d8aff8566d6bfdb5df751645fa9f3ee8c72dec5a82803d9c0d20461c1b1890e0",
+    "vera/cards/body.png": "2c5c14df87e9281a2a7bc97ea15a4279379229b28187c8d92fb931cb97178c35",
+    "vera/cards/backhair.png": "e81b59903f70ad6eaaddf4f77f334ddd7ec0821283cdc71bdd50ee3b054aa8aa",
+    "nico/cards.js": "eea8a4f047a54e1e65b1fbfd0b626f5c011f18af56665b94be4c4d333e7abbd8",
+    "nico/meta.json": "2ddff3d69b457d6b2dec426528597b47795f9ea2804fbe5bdd3d56a632a1c295",
+    "nico/cards/head.png": "fef79a67230b1ebcfa1c7d5adeb62d89a206f2307df670c3c09dfe06f3017d5b",
+    "nico/cards/body.png": "3a77652ead507086820c33197214d74ae7cd713a053cf26380eddeddccdd8d98",
+    "nico/cards/hat.png": "ea8ee371e38a5b35ce22bb2013986b9793407bb3ad4757481c9d978ed6118e5d",
+    "lucho/cards.js": "50d23b49c96b6db9dc99e515592350f1600906107ec283e67a32facf4a234bcf",
+    "lucho/meta.json": "413a4e1be65357a504580fff6f56bf43036e0a80bad7283ab02de4ac0902e1f1",
+    "lucho/cards/head.png": "128391555c1b97bbe96e8ae3f920e464a009b44bdea4e5dcf0fd6677dfd6a8b9",
+    "lucho/cards/body.png": "e9a84d232e0bd2008127ef1cab9a3a65a7d35d32ff0e8df4f712ca3ecc1a4af1",
+    "socio/cards.js": "446cd8277dfabccc8f8d25b90e0811de79852369391ee85f2c01bbf953bf5d27",
+    "socio/meta.json": "1b36977563a8910bce5bdc31d1798f5c77f66d9e7586dadacd379bdccbb5258c",
+    "socio/cards/head.png": "851e0a40bf0111e9f4aebf5052155ade145f335905875b8660d49ef4c4d27a23",
+    "socio/cards/body.png": "47599e72bc0352f7d856ce2fd281820ebd8a75994754e66d2de3e8d8a37397b9",
+    "anita/cards.js": "e289f3b6dcacde89ea2070244ddb2fd85836d02bba57164ef1dd0a16a52812c6",
+    "anita/meta.json": "a6cade62be58eb847d3e9c830d34bdd1ece6e631e9dd57658dce02427ac95265",
+    "anita/cards/head.png": "055d10dd1c3daa46dc53ab6761acbecf01669bbda09766a7d00bff430f45691d",
+    "anita/cards/body.png": "76a6d092d0dd9807ccbc09a53fe4d057481ce42f876847a6017823a7ea7fe432",
+    "anita/cards/backhair.png": "462dd52bf363dbf52d9c34090d9dcde3ece16c24439f43c9d014933631d2697e",
+    "patricia/cards.js": "18a3cc39976086f8414830a0859b81bce320a644405d91ad873aa81500827dcc",
+    "patricia/meta.json": "e625ed42b4a000c3addccd2c84983fbe54dec86e54427e8ca832e6c23cc92807",
+    "patricia/cards/head.png": "8559a22d29b562f5ba9815e1c950180639253b7f4e5a4ee1ec165d0f0a395ee1",
+    "patricia/cards/body.png": "74fa22c4cbae08fd0bc9a32d5e992a55fd0b04720e14c7e41a724ba9d114b732",
+    "patricia/cards/backhair.png": "04173319e00a04473e8b1505a9f0b01a1c8b79b9e56783a2efdf7d65ac06f0e2",
+    "tere/cards.js": "2fbacc09fad30a298e3e78fc7169deaed516668d6762165447c5527a76699a4d",
+    "tere/meta.json": "f1c8cc8714aebe13fd3da05a42f3cd0a9736c4197d760b57cfda4aefb2c93121",
+    "tere/cards/head.png": "4c51de2de43194b6a96a346398602873220633840ef10b54e3cc33915090a35e",
+    "tere/cards/body.png": "52727fbad63b76d605c857ba6191e4174fcb2a835225f063ae281e5895fb0fd6",
+    "tere/cards/backhair.png": "ebfc383cec59d43a6b03e02529b5f892f589b376b0bbbfc9b4516003bf5a1a89",
+    "eva/cards.js": "e76e1f762224db94f8cc4e91ad12c0da0af175715e8b8d3fa4b67769a0bc48bf",
+    "eva/meta.json": "0deb97bf28a2ecbda3c098cf71d3792817f5d82e323598e2d4304090e2a5d350",
+    "eva/cards/head.png": "03b61375b88089fc67525947324bac685f3a63839b7dbd4ccc5c3d19cea86698",
+    "eva/cards/body.png": "46fcbcc44fbb9621bbe66be92cc7c5f55e1984d7d45909b222f224c343099c75",
+    "eva/cards/backhair.png": "9f222d5f7271b70f50f190aa4e1b3ec6e3279aaa79603138d05f90086926baa6",
+    "tito/cards.js": "095c3123441f3100968a7a421b811b99fad2b3dac87c8ab433e4e5729802c244",
+    "tito/meta.json": "9b9dcf2b704c97b38783a7d86c50ec851bc920c7f47d00a068f297de59c411ff",
+    "tito/cards/head.png": "493e5a36ccc83db18477ff646b738e4d994241f688ef312f0eafbec5bd9ae8a8",
+    "tito/cards/body.png": "b07e087fbd02bc9d4e4f9bdb58f90f1d935ac8be33f02a2a54384678a7238840"
+  }
+}

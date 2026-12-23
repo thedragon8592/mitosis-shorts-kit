@@ -1,0 +1,100 @@
+{
+  "identidad": {
+    "id": "vera",
+    "modelo": "joven",
+    "rol": "joven",
+    "voz": "vera",
+    "tipo": "joven",
+    "look": "youngwoman",
+    "peinado": "coleta",
+    "ropa": "blusa",
+    "escala": 0.6,
+    "bodyh": 2.02,
+    "bodyw": 0.55,
+    "headk": 1,
+    "cabello": "#342036",
+    "principal": "#ef4051",
+    "secundario": "#812347",
+    "acento": "#ffd03c",
+    "accesorios": [
+      "collar"
+    ],
+    "rasgos": {
+      "chimuelo": false,
+      "stubble": false,
+      "freckles": false,
+      "glasses": false,
+      "lashes": true,
+      "ceja": -0.038,
+      "ojos": 1.08,
+      "eye_dx": 0.028
+    }
+  },
+  "acabado": 3,
+  "huella": "c44421632d8dc52448fb4f123d637877cde97a825787110c14b7ef75818c5fb3",
+  "geom": {
+    "bw": 0.55,
+    "bh": 2.02,
+    "bx": 0,
+    "y0": 0.78,
+    "y1": 2.8,
+    "x0": -0.55,
+    "x1": 0.55,
+    "feet": 4.85,
+    "hips": [
+      0,
+      2.5999999999999996
+    ],
+    "neck": [
+      0.0,
+      0.78
+    ],
+    "shL": [
+      -0.4,
+      1.1800000000000002
+    ],
+    "shR": [
+      0.4,
+      1.1800000000000002
+    ],
+    "hipL": [
+      -0.28,
+      2.5999999999999996
+    ],
+    "hipR": [
+      0.3,
+      2.5999999999999996
+    ],
+    "headk": 1
+  },
+  "traje": {
+    "bodyx": 0,
+    "bodyh": 2.02,
+    "bodyw": 0.55,
+    "headk": 1,
+    "hair": "#342036",
+    "hat": null,
+    "hat_col": "#ef4051",
+    "band": "#ffd03c",
+    "shirt": "#ef4051",
+    "moustache": null,
+    "beard": false,
+    "toothpick": false,
+    "chimuelo": false,
+    "stubble": false,
+    "freckles": false,
+    "glasses": false,
+    "lashes": true,
+    "ceja": -0.038,
+    "ojos": 1.08,
+    "eye_dx": 0.028
+  },
+  "piezas": [
+    "head",
+    "body",
+    "backhair"
+  ],
+  "has_hat": false,
+  "has_tails": false,
+  "escala": 0.6
+}

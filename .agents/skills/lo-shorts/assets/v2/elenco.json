@@ -1,0 +1,28 @@
+{
+  "actores": [
+    {
+      "id": "alumno",
+      "modelo": "escolar",
+      "voz": "alumno",
+      "rol": "escolar"
+    },
+    {
+      "id": "profe",
+      "modelo": "profesora",
+      "voz": "profe",
+      "rol": "profesora"
+    },
+    {
+      "id": "amiga",
+      "modelo": "companera",
+      "voz": null,
+      "rol": "escolar"
+    },
+    {
+      "id": "agente",
+      "modelo": "fbi",
+      "voz": null,
+      "rol": "adulto"
+    }
+  ]
+}

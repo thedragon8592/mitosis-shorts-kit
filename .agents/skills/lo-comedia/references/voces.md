@@ -1,0 +1,14 @@
+# Lectura y grabación
+
+1. Bloquea una voz por ID, edad aparente, acento y relación con el interlocutor. Si hay voces aprobadas, reutilízalas. Una voz nueva necesita prueba de una línea. Evita clonar o pedir que imite a una persona real.
+2. Genera un bloque de texto literal para cada personaje, en orden de aparición. Conserva la puntuación y escribe con letras números que importen. Si el usuario quiere un único archivo, separa turnos con un hueco cómodo para cortar. Preserva ese máster y monta copias. No exijas que recorte los archivos.
+3. **Google AI Studio.** Sugiere una voz de catálogo por su función, con alternativa descriptiva si no aparece. Prompt de dirección fuera del texto hablado. Punto de partida opcional de temperatura 0,7 si el control existe. Variar la actuación antes de tocar parámetros. Con más personajes que voces disponibles, grabar por rol y unir en una única pista si se desea.
+4. **ElevenLabs.** Elegir una voz autorizada en español por timbre y edad, usando la misma para todas las líneas del rol. Dar una ficha de interpretación para escogerla y un bloque separado con el parlamento limpio. Si el modo presenta estabilidad, empezar en la zona media y ajustar al oído. No pegar instrucciones en un campo que vaya a leerlas. Evitar confiar en una etiqueta que el modo no admita.
+5. Ejemplo de dirección «Español latino conversacional. Hablas a una sola persona a un metro. Empieza seguro de haber ganado. Desconfía al oír la respuesta. Termina más bajo, como si los demás no debieran enterarse. Sin narrador ni risa añadida».
+6. Escucha lado a lado. Comprueba el turno que dispara la reacción, la palabra con el giro y el instante de contacto en pantalla. No acelerar toda la pista por una frase larga. Recortar primero redundancias y luego pedir otra toma del turno. Ajustar el montaje al audio real. Si la pista omite una grosería a censurar, no añadirla. Si se pidió censura, reemplazar solo la sílaba en la copia de montaje, conservar el original.
+
+## Contrato de la ficha
+
+`duracion_s` mide el episodio, `fps` el montaje. Cada clave de `reparto` conserva `rol`, `edad` descriptiva y `voz` con ID o `null`. Un `beat` tiene `inicio` y `fin` en segundos, `actor`, `funcion`, `accion` y `texto` opcional. Escribe `siembra`, `remate` y `reaccion` sin tildes como valores de control. El resto de las funciones es libre. Marcar `solape: true` en la segunda intervención solo si se pisan deliberadamente y pertenecen a dos voces. Los intervalos mudos pueden coincidir con acción hablada. Los finales en cuadros son exclusivos. Un ensayo puede usar decimales. Un cierre aprobado requiere revisar los cuadros del archivo real.
+
+El validador usa el reparto escrito como fuente de verdad. No reconoce hablantes por timbre. Si hay versión anterior, comparar IDs con su ficha antes de aceptar la nueva. Para contrastar la mezcla completa usar un WAV PCM de la misma duración. Una toma individual de voz tendrá otra longitud.

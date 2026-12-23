@@ -1,0 +1,74 @@
+{
+  "fichas": [
+    {
+      "id": "nico",
+      "modelo": "escolar",
+      "voz": null,
+      "rol": "escolar",
+      "aspecto": {
+        "principal": "#12634f",
+        "secundario": "#fffbee",
+        "acento": "#d4a940",
+        "peinado": "juvenil",
+        "ropa": "cardigan",
+        "cabello": "#eda334",
+        "accesorios": [],
+        "rasgos": {
+          "freckles": true
+        }
+      }
+    },
+    {
+      "id": "ines",
+      "modelo": "companera",
+      "voz": null,
+      "rol": "escolar",
+      "aspecto": {
+        "principal": "#125747",
+        "secundario": "#fffbee",
+        "acento": "#d4a940",
+        "peinado": "coleta",
+        "ropa": "cardigan",
+        "cabello": "#3c2823",
+        "accesorios": [],
+        "rasgos": {
+          "freckles": false
+        }
+      }
+    },
+    {
+      "id": "tomas",
+      "modelo": "escolar",
+      "voz": null,
+      "rol": "escolar",
+      "aspecto": {
+        "principal": "#175949",
+        "secundario": "#fffbee",
+        "acento": "#d4a940",
+        "peinado": "corto",
+        "ropa": "cardigan",
+        "cabello": "#1c1527",
+        "accesorios": [],
+        "rasgos": {
+          "freckles": false
+        }
+      }
+    }
+  ],
+  "archivos": {
+    "elenco.js": "aa9b8af4b507ce3feb5c7f6f3a5c7758374859cb5dcd63ad4f552a1f1d37c034",
+    "nico/cards.js": "1ff55d2b5e664c93eacbe5a8fcfb9d3e72130eaf6fe8e3491f0d82ae505e4fe4",
+    "nico/meta.json": "0eb2ce07ff662c247c87a67d86e331cd7605c0f227f8ac1b0f2c4111e3d379fd",
+    "nico/cards/head.png": "6ea47754a3d3a9e3e3a2b4f4d154694b3d28fd422ea44bba1895b27738dc61fa",
+    "nico/cards/body.png": "af41c7c966c97097a684e4991c00895bc7dceaf83962818e2b113bfa150ee9c5",
+    "ines/cards.js": "78aac777a5ecc99c714b23c2603d354ee8492d1e0e6301f430eb7623b1166bd4",
+    "ines/meta.json": "f43a3935e1fea7c642fa2e71e2c8ccc9cc297ea80dbbe09041273cbd19b12706",
+    "ines/cards/head.png": "fee64dfd05416550de1177c8fb74684a781622167933efedf8a85750a3f6f10d",
+    "ines/cards/body.png": "a464b0e07dfef35afb2a8eceb0a17d8255e63f55f4e42eac57abd4f8e847f820",
+    "ines/cards/backhair.png": "1f5f4ad6add1cef3153970f96fd2d48c99dfd7277f61e52611e1847892096769",
+    "tomas/cards.js": "50983e7fb2dff544481902665bf83c5416a4f79c18afee3ea4f0237cf9851f80",
+    "tomas/meta.json": "2b84593ca61ccbb6efb99fd252c81c3c5fabce8ca384c3dcc023d82c29b56459",
+    "tomas/cards/head.png": "c073843c9f94694ab974bafc85c0f0d5601fbdc0f63fd18824b945742d07b1d1",
+    "tomas/cards/body.png": "746a3b56b257e10ea8dc93f48d10972a6daabb227b691002c071c32390abe592"
+  }
+}

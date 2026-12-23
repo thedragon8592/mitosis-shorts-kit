@@ -1,0 +1,16 @@
+test_actor (__main__.Pruebas.test_actor) ... ok
+test_aprobacion (__main__.Pruebas.test_aprobacion) ... ok
+test_audio_y_mezcla (__main__.Pruebas.test_audio_y_mezcla) ... ok
+test_cortes (__main__.Pruebas.test_cortes) ... ok
+test_cruce (__main__.Pruebas.test_cruce) ... ok
+test_fonemas (__main__.Pruebas.test_fonemas) ... ok
+test_lectura (__main__.Pruebas.test_lectura) ... ok
+test_lectura_privada (__main__.Pruebas.test_lectura_privada) ... ok
+test_musica (__main__.Pruebas.test_musica) ... ok
+test_pista (__main__.Pruebas.test_pista) ... ok
+test_voz_de_extra (__main__.Pruebas.test_voz_de_extra) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 3.090s
+
+OK

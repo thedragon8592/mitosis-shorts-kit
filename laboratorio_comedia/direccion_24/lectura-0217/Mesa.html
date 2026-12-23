@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mitosis · Mesa de lectura</title>
+<style>
+*{box-sizing:border-box}body{background:#141917;color:#f8f5ec;font:16px/1.5 system-ui;margin:0}main{max-width:1080px;padding:28px clamp(16px,4vw,52px);margin:auto}
+h1{font-size:clamp(29px,5vw,58px);line-height:1.1;letter-spacing:-.044em;margin:.35em 0}header{display:flex;align-items:center;gap:10px;justify-content:space-between;font-weight:800;letter-spacing:.07em;font-size:.85em;color:#acdfc0}
+b,output{font-variant-numeric:tabular-nums}p{margin:4px 0 14px}#cta{padding:18px;background:#26302d;border:1px solid #44534c;border-radius:12px;display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-block:26px}output{color:#ffce7c;font-weight:bold}
+small,.soft{color:#becbc1}input{accent-color:#faca79;width:100%;margin:16px 0 10px}#mensaje{color:#ffcf7a;font-size:1.12em}h2{font-size:1.08em;margin:.3em 0}
+article{display:grid;grid-template-columns:105px 1fr minmax(180px,24%);gap:14px;border-top:1px solid #3a4740;padding:20px 0;align-items:start}
+article p{margin:4px 0;font-size:.96rem}article strong{font-size:1.15rem;line-height:1.25}article span{display:block}article>small{font:14px/1.6 ui-monospace,monospace;color:#e0e7e2}.tono{color:#f7c476}.si{color:#ace5c8}
+.track{height:9px;position:relative;background:#333e39;border-radius:3px;margin:11px 0 7px}.track i{display:block;background:currentColor;height:100%;border-radius:3px}.track em{position:absolute;top:-3px;bottom:-3px;width:2px;background:white}footer{border-top:1px solid #566359;padding:18px 0;font-size:.89em;color:#bdcdc3}#resumen{font-size:1.1em}#voces{color:#b3e1c4}
+@media(max-width:690px){#cta,article{grid-template-columns:1fr;gap:8px}article>div:last-child{margin-top:3px}article>small{font-size:.81rem}#cta{padding:14px}header{font-size:.72em}input{margin:10px 0}#resumen{font-size:1em}}
+</style>
+<main>
+<header>MITOSIS ∕ MESA DE LECTURA <span>ANTES DE GRABAR</span></header>
+<h1 id="titulo"></h1><p id="resumen"></p><div id="voces"></div>
+<section id="cta"><div><label for="ppm">Ensayar a <output id="valor" for="ppm"></output> palabras por minuto</label><input type="range" min="90" max="340" step="5" id="ppm" value="180"><small>La velocidad es una hipótesis. Mueve el control para probar otra lectura sin alterar ninguna frase.</small></div>
+<div><b id="mensaje" aria-live="polite"></b><p id="total"></p><small>La raya blanca marca el tiempo disponible. Cada barra compara la voz con su propio espacio.</small></div></section>
+<h2>Lectura por momentos</h2><div id="filas"></div>
+<footer>Las palabras por minuto exigidas usan el intervalo escrito menos las reservas explícitas. La simulación supone turnos sucesivos al mismo ritmo. Conserva los bloques de acción y los huecos del guion. No añade respiraciones ni mide una grabación. Una toma real manda sobre este cálculo.</footer>
+</main>
+<script>
+const d={"titulo": "No le escribas (2:17 AM)", "duracion": 50, "palabras": 161, "turnos": 13, "ppm_global": 193.2, "reparto": {"Lucas": 81, "Andrés": 56, "Valentina": 24}, "bloques": [{"nombre": "El pulgar", "desde": 0, "fin": 2, "reserva": 0, "util": 2, "n": 0, "voces": [], "ppm": 0.0, "nota": "Vale y el borrador bastan para plantear el peligro. El dedo debe dejar libre el botón."}, {"nombre": "La entrada", "desde": 2, "fin": 4, "reserva": 0, "util": 2, "n": 6, "voces": [{"id": "Lucas", "n": 6}], "ppm": 180.0, "nota": "Lucas quiere frenar el dedo sin asustar a Andrés. Dejar que el aire se le acabe al final."}, {"nombre": "La defensa", "desde": 4, "fin": 7, "reserva": 0, "util": 3, "n": 13, "voces": [{"id": "Andrés", "n": 13}], "ppm": 260.0, "nota": "Andrés protege el teléfono antes de buscarle los ojos."}, {"nombre": "La orden", "desde": 7, "fin": 11, "reserva": 0, "util": 4, "n": 10, "voces": [{"id": "Lucas", "n": 10}], "ppm": 150.0, "nota": "El nombre del servicio sale como una prueba que ya han discutido. La última instrucción va más baja."}, {"nombre": "El cargador", "desde": 11, "fin": 15, "reserva": 0, "util": 4, "n": 14, "voces": [{"id": "Andrés", "n": 7}, {"id": "Lucas", "n": 7}], "ppm": 210.0, "nota": "Que el público pueda encontrar el cable un instante antes que Andrés. La punta conectada al equipo lo identifica mejor que un enchufe suelto."}, {"nombre": "El perro", "desde": 15, "fin": 20, "reserva": 0, "util": 5, "n": 20, "voces": [{"id": "Andrés", "n": 10}, {"id": "Lucas", "n": 10}], "ppm": 240.0, "nota": "Lucas conoce esa historia demasiado bien. Una mirada que se le escapa basta."}, {"nombre": "La amenaza", "desde": 20, "fin": 26, "reserva": 0, "util": 6, "n": 32, "voces": [{"id": "Andrés", "n": 19}, {"id": "Lucas", "n": 13}], "ppm": 320.0, "nota": "Dos voces, una amenaza lenta y una caída de rodillas. Probar primero este bloque a oído. Con texto en pantalla hay que justificar el paso del botón de enviar al micrófono."}, {"nombre": "La reconciliación", "desde": 26, "fin": 34, "reserva": 0.4, "util": 7.6, "n": 26, "voces": [{"id": "Lucas", "n": 26}], "ppm": 205.26, "nota": "Lucas afloja la mano antes de acercarse. Sostener la mirada cuesta tiempo. La pausa de 0,4 s viene escrita en la propuesta."}, {"nombre": "La entrega", "desde": 34, "fin": 38, "reserva": 0, "util": 4, "n": 7, "voces": [{"id": "Andrés", "n": 7}], "ppm": 105.0, "nota": "La voz se afloja. Andrés entrega el aparato al terminar de confiar en Lucas. Conservar la posición de la mano al cortar."}, {"nombre": "Dos teléfonos", "desde": 38, "fin": 41, "reserva": 0, "util": 3, "n": 0, "voces": [], "ppm": 0.0, "nota": "El de Andrés queda a la vista en la mesa, apagado. Suena el de Lucas en el bolsillo. Cortar el piano con el aviso."}, {"nombre": "La nota de Valentina", "desde": 41, "fin": 46, "reserva": 0, "util": 5, "n": 24, "voces": [{"id": "Valentina", "n": 24}], "ppm": 288.0, "nota": "Sin burla marcada. Habla desde el otro cuarto, preocupada por la pizza. Mantener la cara de Andrés a la vista mientras reconoce a quién escucha."}, {"nombre": "La despedida", "desde": 46, "fin": 49, "reserva": 0, "util": 3, "n": 9, "voces": [{"id": "Lucas", "n": 9}], "ppm": 180.0, "nota": "Separar el mensaje de la despedida con el gesto de soltar el micrófono. Lucas puede seguir sonando considerado."}, {"nombre": "La puerta", "desde": 49, "fin": 50, "reserva": 0, "util": 1, "n": 0, "voces": [], "ppm": 0.0, "nota": "Comparar el golpe de la puerta por sí solo con la versión reforzada. Ver si se entiende la mano de Andrés todavía suspendida."}]},q=id=>document.getElementById(id),fmt=(n,k=1)=>n.toLocaleString('es',{maximumFractionDigits:k})
+const add=(p,t,x,c)=>{const z=document.createElement(t);z.textContent=x||'';if(c)z.className=c;p.append(z);return z}
+q('titulo').textContent=d.titulo
+q('resumen').textContent=[d.palabras+' palabras',d.turnos+' intervenciones',fmt(d.duracion)+' s de guion',fmt(d.ppm_global)+' palabras/min en total'].join('   ·   ')
+q('voces').textContent=Object.entries(d.reparto).map(([k,n])=>k+'  '+n).join('   /   ')
+function dibujar(){
+ const v=Number(q('ppm').value);q('valor').textContent=v
+ let sinVoz=d.duracion,mas=0,riesgos=0
+ q('filas').replaceChildren()
+ for(const b of d.bloques){
+ const r=add(q('filas'),'article')
+ add(r,'small',fmt(b.desde,2)+' – '+fmt(b.fin,2)+' s')
+ const centro=add(r,'div');add(centro,'strong',b.nombre)
+ if(b.n)add(centro,'span',b.voces.map(x=>x.id+' × '+x.n).join('   ·   '),'soft')
+ if(b.n&&b.reserva)add(centro,'small','Se guardan '+fmt(b.reserva,2)+' s de pausa o acción.')
+ if(b.nota)add(centro,'p',b.nota)
+ const fin=add(r,'div')
+ if(!b.n){add(fin,'span','Acción sin diálogo','soft');continue}
+ const seg=b.n*60/v,ex=seg-b.util,h=ex>1e-6
+ sinVoz-=b.util
+ if(h){mas+=ex;riesgos++}
+ fin.className=h?'tono':'si'
+ add(fin,'b',fmt(b.ppm)+' palabras/min')
+ const barra=add(fin,'div','','track'),max=Math.max(b.util,seg)*1.03
+ add(barra,'i').style.width=(seg/max*100)+'%';add(barra,'em').style.left=(b.util/max*100)+'%'
+ add(fin,'small',fmt(seg,2)+' s de voz en '+fmt(b.util,2)+' s')
+ add(fin,'span',Math.abs(ex)<1e-6?'Al límite':(h?'Faltan ':'Margen de ')+fmt(Math.abs(ex),2)+' s')
+ }
+ q('mensaje').textContent=riesgos?(riesgos===1?'1 bloque pide más tiempo':riesgos+' bloques piden más tiempo'):'La lectura cabe en los bloques'
+ q('total').textContent='Sin acortar otros bloques, la prueba ocuparía '+fmt(d.duracion+mas)+' s. Redistribuyendo el diálogo libremente, '+fmt(d.palabras*60/v+sinVoz)+' s.'
+}
+q('ppm').oninput=dibujar;dibujar()
+</script></html>

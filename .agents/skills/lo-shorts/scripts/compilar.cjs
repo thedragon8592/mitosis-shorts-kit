@@ -1,6 +1,8 @@
 // Basado en 09_solo_una/referencia.mjs y 16_rick/build.mjs. No se reducen las muestras de los shaders.
 const fs=require('node:fs')
-const {join,resolve,relative}=require('node:path')
+const {join,resolve,relative,dirname}=require('node:path')
+const {createHash}=require('node:crypto')
+const {isDeepStrictEqual}=require('node:util')
 const ejemplo=process.argv[4]||'sala'
 if(!['sala','tunel','aula'].includes(ejemplo))throw Error('prueba desconocida')
 const [project,dest]=process.argv.slice(2,4).map(s=>resolve(s))
@@ -21,6 +23,22 @@ const shared={name:'three-del-proyecto',setup(b){
 }}
 const build=opts=>run({nodePaths,absWorkingDir:home,...opts,plugins:[shared,...(opts.plugins||[])]})
 async function compilar(){
+const elenco=custom && join(dirname(custom),'elenco.json')
+const conFicha=elenco && fs.existsSync(elenco) && fs.existsSync(join(dirname(custom),'reparto/elenco.js'))
+if(conFicha){
+  const carpeta=join(dirname(custom),'reparto')
+  const json=p=>JSON.parse(fs.readFileSync(p,'utf8').replace(/^\uFEFF/,''))
+  const registro=join(carpeta,'continuidad.json')
+  if(fs.existsSync(registro)){
+    const {fichas,archivos}=json(registro)
+    if(!isDeepStrictEqual(json(elenco).actores,fichas))
+      throw Error('El elenco cambió desde la generación de las tarjetas. Prepara una versión nueva.')
+    for(const [nombre,esperado] of Object.entries(archivos)){
+      const actual=createHash('sha256').update(fs.readFileSync(join(carpeta,nombre))).digest('hex')
+      if(actual!==esperado)throw Error('El reparto cambió en '+nombre+'. Revisa la ficha aprobada.')
+    }
+  }
+}
 if(ejemplo==="sala"){
 if(!custom){
 const checks=await build({entryPoints:[join(root,'checks.ts')],bundle:true,platform:'node',write:false,format:'cjs'})
@@ -63,15 +81,28 @@ fs.writeFileSync(join(dest,'maiz.bin'),Buffer.from(particles.buffer))
 const compiled=await build({entryPoints:[custom||join(home,'assets','prueba',ejemplo+'.js')],bundle:true,outfile:join(dest,'visor.js'),
   metafile:true,loader:{'.png':'dataurl','.bin':'binary'},
   alias:{'lo-camara':join(home,'assets/prueba/camara.js'),'lo-luz':join(home,'assets/prueba/luz.js'),
-  'lo-aula':join(home,'assets/prueba/aula'),'lo-fuentes':lib,'lo-actor':join(home,'assets/prueba/actor.js'),'lo-zorro':join(home,'assets/estudio/24_subasta/foxHD.ts'),'lo-blue':join(dest,'azul','cards.js'),'lo-motion':join(dest,'movimiento.json'),'lo-corn':join(dest,'maiz.bin'),'lo-cards':join(dest,'cards.js')},
+  'lo-aula':join(home,'assets/prueba/aula'),'lo-fuentes':lib,'lo-actor':join(home,'assets/prueba/actor.js'),
+  'lo-v2':join(home,'assets/v2'),'lo-actor-v2':join(home,'assets/v2/actor-v2.js'),
+  'lo-rostro':join(home,'assets/v2/rostro.js'),'lo-actuacion':join(home,'assets/v2/actuacion-v2.js'),
+  'lo-luz-v2':join(home,'assets/v2/luz-v2.js'),'lo-sets':join(home,'assets/v2/sets-v2.js'),
+  'lo-zorro':join(home,'assets/estudio/24_subasta/foxHD.ts'),'lo-blue':join(dest,'azul','cards.js'),'lo-motion':join(dest,'movimiento.json'),'lo-corn':join(dest,'maiz.bin'),'lo-cards':join(dest,'cards.js')},
   plugins:[{name:'sen-imports',setup(b){
     b.onResolve({filter:/^\/cartoon\//},args=>({path:join(lib,'sen',args.path.slice(1))}))
   }}]})
 const modules=Object.keys(compiled.metafile.inputs).map(k=>k.replaceAll('\\','/'))
+if(conFicha){
+  for(const modulo of ['v2/actor-v2.js','v2/rostro.js','v2/actuacion-v2.js','v2/luz-v2.js','v2/sets-v2.js','v2/paletas.js'])
+    if(!modules.some(m=>m.endsWith(modulo))) throw Error('Falta el módulo de producción '+modulo)
+  const elegido=join(dirname(custom),'reparto/elenco.js')
+  if(!modules.some(m=>resolve(home,m)===elegido)) throw Error('La escena debe importar su propio reparto/elenco.js')
+}
 const instances=modules.filter(x=>x.endsWith('/three/build/three.module.js'))
 if(instances.length!==1)throw Error('Se esperaba una única versión de Three. '+instances.join(', '))
-for(const src of ['sen/cartoon/look.js','cartoon-3d/templates/bridge/paint.ts','winklore/kit/light.ts','animated/code/src/engine/look/premium.ts','prueba/actor.js']){
+for(const src of ['sen/cartoon/look.js','cartoon-3d/templates/bridge/paint.ts','winklore/kit/light.ts','animated/code/src/engine/look/premium.ts']){
  if(!modules.some(s=>s.endsWith(src)))throw Error('Falta '+src)
+}
+if(!modules.some(s=>s.endsWith('prueba/actor.js')||s.endsWith('v2/actor-v2.js'))){
+ throw Error('Falta prueba/actor.js o v2/actor-v2.js')
 }
 fs.writeFileSync(join(dest,'modulos.json'),JSON.stringify(modules,null,2))
 }

@@ -1,0 +1,39 @@
+{
+ "i": 35,
+ "id": "3vIATuQK4XI",
+ "url": "https://www.youtube.com/shorts/3vIATuQK4XI",
+ "canal": "UCoGDh1Xa3kUCpok24JN5DKA",
+ "titulo": "Actúa natural 🫣",
+ "dia": "20231109",
+ "sha256": "76dc429c2c6b8b8c42be3218d773e47dd986fe1aebe95c55ad482897fba50901",
+ "w": 360,
+ "h": 640,
+ "fps": 30.00221,
+ "frames": 408,
+ "s": 13.599,
+ "audio_s": 13.6534,
+ "fin_previo": 340,
+ "voz_previa": true,
+ "cortes_previos": [
+  13,
+  55,
+  125,
+  181,
+  249,
+  290,
+  340,
+  350
+ ],
+ "scenedetect": [
+  13,
+  55,
+  125,
+  181,
+  249,
+  272,
+  290,
+  340,
+  350
+ ],
+ "muestreo": 82
+}

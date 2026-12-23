@@ -1,0 +1,42 @@
+{
+ "i": 30,
+ "id": "l_dAJGIN-NA",
+ "url": "https://www.youtube.com/shorts/l_dAJGIN-NA",
+ "canal": "UCoGDh1Xa3kUCpok24JN5DKA",
+ "titulo": "Cuando Enchufe salió en La Cotorrisa",
+ "dia": "20260129",
+ "sha256": "81fe4a5bcb4fed2406a202ad6256a0349220fa6fe2a46206f3df1115c7fe2d79",
+ "w": 360,
+ "h": 640,
+ "fps": 24.0,
+ "frames": 1210,
+ "s": 50.4167,
+ "audio_s": 50.433,
+ "fin_previo": 1210,
+ "voz_previa": true,
+ "cortes_previos": [
+  669,
+  683,
+  729,
+  1058,
+  1093,
+  1139
+ ],
+ "scenedetect": [
+  117,
+  123,
+  331,
+  562,
+  610,
+  625,
+  633,
+  665,
+  681,
+  724,
+  737,
+  1058,
+  1093,
+  1139
+ ],
+ "muestreo": 303
+}

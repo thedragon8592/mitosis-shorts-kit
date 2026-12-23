@@ -1,0 +1,491 @@
+{
+  "juanito": {
+    "id": "juanito",
+    "nombre": "Juanito",
+    "edad": "9",
+    "voz": "Puck",
+    "tipo": "El negociador",
+    "identidad": "Mechones en punta, pecas y mochila. El rayo azul y amarillo lo identifica en el patio.",
+    "deseo": "Quiere que lo tomen en serio. Cuando lo acorralan, convierte el castigo en un trato. Nunca deja solo a alguien más pequeño.",
+    "gesto": "Mira lo que vale el objeto, después al adulto. Esconde la sonrisa con el hombro cuando cree que ya ganó.",
+    "direccion": "Niño de primaria. Dicción despierta y pícara. Ensaya el negocio como un adulto. La voz se vuelve chiquita si lo descubren.",
+    "frase": "Si yo junto los pedazos, ¿cuenta como que lavé los platos?",
+    "accion": "Extiende la mano para cerrar el trato cuando todavía suena el último trocito.",
+    "pareja": "Iris conoce todas sus excusas. Milo sabe cuánto cuestan. Con Lucho le toca a veces ser el adulto.",
+    "limite": "No convertirlo en un adulto en miniatura. Corre por vergüenza y mira atrás para saber si lo siguen.",
+    "grupo": "Protagonistas",
+    "episodios": [
+      [
+        1,
+        "Juanito"
+      ],
+      [
+        2,
+        "Juanito"
+      ],
+      [
+        11,
+        "Juanito"
+      ],
+      [
+        12,
+        "Juanito"
+      ],
+      [
+        13,
+        "Juanito"
+      ],
+      [
+        15,
+        "Juanito"
+      ]
+    ]
+  },
+  "vera": {
+    "id": "vera",
+    "nombre": "Vera",
+    "edad": "26",
+    "voz": "Aoede",
+    "tipo": "La cómplice",
+    "identidad": "Coleta oscura de lado, pasador dorado, ceja alta y acento coral.",
+    "deseo": "Le encantan los planes baratos hasta que ponen en evidencia algo que le importa. Puede iniciar el desastre y también elegir perder con elegancia.",
+    "gesto": "Interrumpe al otro con un dedo. Cuando va a admitir algo sincero se recoge el pelo para ganar medio segundo.",
+    "direccion": "Voz joven y directa. Entra enseguida y baja el volumen cuando propone una locura. La sinceridad le sale sin adornos.",
+    "frase": "Espérate, espérate. Déjalo así. Él juraba que era irrompible.",
+    "accion": "Pone el recibo junto a los pedazos y toma la foto antes de que alguien barra.",
+    "pareja": "Nico ejecuta lo que ella propone demasiado pronto. Con Lucho se queda sin argumento porque él sí la escucha.",
+    "limite": "Darle decisiones propias y al menos una ocasión de equivocarse. Su función va más allá de mirar mal al novio.",
+    "grupo": "Protagonistas",
+    "episodios": [
+      [
+        2,
+        "Vera"
+      ],
+      [
+        6,
+        "Vale"
+      ],
+      [
+        7,
+        "Paula"
+      ],
+      [
+        9,
+        "Sofi"
+      ],
+      [
+        10,
+        "Ana"
+      ],
+      [
+        16,
+        "Recepcionista"
+      ],
+      [
+        19,
+        "Cami"
+      ]
+    ]
+  },
+  "nico": {
+    "id": "nico",
+    "nombre": "Nico",
+    "edad": "24",
+    "voz": "Fenrir",
+    "tipo": "El que improvisa",
+    "identidad": "Gorra violeta ladeada, pelo cobrizo, cierre amarillo y pecas. Más alto y ancho de hombros que Juanito.",
+    "deseo": "Quiere quedar bien frente a todo el mundo. Acepta antes de oír las condiciones. Se hunde por intentar que nadie pase vergüenza.",
+    "gesto": "Lanza los brazos como si presentara un premio. Los ojos piden ayuda un instante antes de que se le borre la sonrisa.",
+    "direccion": "Joven adulto, rápido y encantador. Empieza cada excusa con seguridad de vendedor. Pierde aire al descubrir el costo.",
+    "frase": "¡Menos mal que lo probé! Imagínate si le pasaba a una visita.",
+    "accion": "Ofrece el asa intacta con una sonrisa. Ve la expresión del dueño y se la guarda en el bolsillo.",
+    "pareja": "Vera le da cuerda. Rolo le pone precio al desastre. Con Lucho jura que tiene todo calculado.",
+    "limite": "No gritar cada frase. El intento de mantener la dignidad es la mitad de la gracia.",
+    "grupo": "Protagonistas",
+    "episodios": [
+      [
+        2,
+        "Nico"
+      ],
+      [
+        3,
+        "Dani"
+      ],
+      [
+        4,
+        "Beto"
+      ],
+      [
+        6,
+        "Andrés"
+      ],
+      [
+        8,
+        "Leo"
+      ],
+      [
+        9,
+        "Luis"
+      ],
+      [
+        10,
+        "Marcos"
+      ],
+      [
+        16,
+        "Nico"
+      ],
+      [
+        20,
+        "Diego"
+      ]
+    ]
+  },
+  "vendedor": {
+    "id": "vendedor",
+    "nombre": "Don Rolo",
+    "edad": "45",
+    "voz": "Charon",
+    "tipo": "El profesional",
+    "identidad": "Bigote de puntas levantadas, barba de un día, pelo oscuro y detalle naranja. En el puesto conserva las pinzas y la curita amarilla.",
+    "deseo": "Le duele que regateen su trabajo. Acepta un papel de mentira y a los diez segundos ya se lo ha tomado personalmente.",
+    "gesto": "Se alisa el bigote, cuenta sin mover la boca y recién después mira al culpable. Un solo estallido por escena.",
+    "direccion": "Adulto grave y cercano. Trata una tontería como asunto de honor. Acentúa el importe o la palabra que le ofende.",
+    "frase": "¿Era de su abuela? Ah. Entonces con más razón le cobro antigüedad.",
+    "accion": "Tacha una cifra en el recibo y agrega un cero. Se lo entrega con ambas manos.",
+    "pareja": "Juanito encuentra el precio justo para ofenderlo. Nico le cree todo mientras Rolo tenga un papel en la mano.",
+    "limite": "En la historia de Juanito es el vendedor que se disfrazó. Su padre es Lucho. Mantener el bigote incluso si aparece con peluca.",
+    "grupo": "Protagonistas",
+    "episodios": [
+      [
+        7,
+        "Mesero"
+      ],
+      [
+        12,
+        "Profesor"
+      ],
+      [
+        16,
+        "Gerente"
+      ],
+      [
+        17,
+        "Jefe"
+      ],
+      [
+        18,
+        "Dueño"
+      ],
+      [
+        19,
+        "Director"
+      ],
+      [
+        20,
+        "Contador"
+      ]
+    ]
+  },
+  "profesora": {
+    "id": "profesora",
+    "nombre": "Profe Iris",
+    "edad": "38",
+    "voz": "Kore",
+    "tipo": "La que espera",
+    "identidad": "Melena castaña, gafas redondas, aretes rojos, bata clara y verde petróleo.",
+    "deseo": "Quiere salir a su hora. Sabe que si espera un segundo más el culpable añade el único dato que faltaba. Los niños también pueden ganarle.",
+    "gesto": "Deja la mano a la mitad del gesto. Mira al cómplice, luego al autor y baja las gafas solo al final.",
+    "direccion": "Adulta firme de aula, natural y sin cantadito. Cuanto peor es la situación, menos subes el volumen.",
+    "frase": "Qué raro. Yo iba a preguntar quién trajo el pegamento.",
+    "accion": "Levanta el libro. El plato entero cuelga pegado a la contraportada.",
+    "pareja": "Juanito le vende un argumento. Ella le da tiempo de sobra para arruinarlo. Con Patricia se invierte la reunión escolar.",
+    "limite": "Sigue siendo profesora. Respetar su voz, estatura y gafas. El silencio tiene recorrido de ojos.",
+    "grupo": "Protagonistas",
+    "episodios": [
+      [
+        11,
+        "Profesora"
+      ],
+      [
+        13,
+        "Profesora"
+      ],
+      [
+        14,
+        "Profesora"
+      ],
+      [
+        15,
+        "Profesora"
+      ]
+    ]
+  },
+  "lucho": {
+    "id": "lucho",
+    "nombre": "Lucho",
+    "edad": "35",
+    "voz": "Iapetus",
+    "tipo": "El experto sin credenciales",
+    "identidad": "Anteojos rectangulares, camisa verde, cuello oscuro y bolsillo. Hombros tranquilos.",
+    "deseo": "Quiere ser útil. Se aprende una habilidad inútil con tanta disciplina que da vergüenza admitir lo bien que funciona.",
+    "gesto": "Se ajusta los lentes por el borde, prueba una vez en pequeño y hace una demostración enorme con idéntica cara.",
+    "direccion": "Voz masculina clara de conversación. Instrucciones precisas de entrenador paciente. Si sale mal, sigues enseñando.",
+    "frase": "Lo importante en estos casos es que nadie pise… Ah. Ya pisé.",
+    "accion": "Sostiene la sonrisa de profesor mientras intenta despegar del suelo la suela entera.",
+    "pareja": "Como papá de Juanito enseña los trucos que heredó de Tito. Como amigo de Nico entrena a quien peor los ejecuta.",
+    "limite": "En los sketches independientes puede ser un técnico o un amigo. Con Juanito mantiene el parentesco y la torpeza cariñosa.",
+    "grupo": "Protagonistas",
+    "episodios": [
+      [
+        1,
+        "Papá"
+      ],
+      [
+        5,
+        "Papá"
+      ],
+      [
+        6,
+        "Fabián"
+      ],
+      [
+        7,
+        "Tomás"
+      ],
+      [
+        10,
+        "Lucho"
+      ],
+      [
+        11,
+        "Papá"
+      ],
+      [
+        19,
+        "Bruno"
+      ]
+    ]
+  },
+  "socio": {
+    "id": "socio",
+    "nombre": "Milo",
+    "edad": "10",
+    "voz": "Leda",
+    "tipo": "El socio",
+    "identidad": "Flequillo corto, lentes redondos, uniforme menta y corbata naranja.",
+    "deseo": "Sabe resolver el examen. Está convencido de que puede tercerizar absolutamente todo lo demás.",
+    "gesto": "Guarda el lápiz antes de oír la pregunta. Cuando el plan funciona hace una seña casi invisible con el índice.",
+    "direccion": "Escolar de voz ligera. Respuestas limpias, rápidas, sin caricatura de genio. No subrayes lo listo que eres.",
+    "frase": "¿Alguien vio quién fue? Es para cobrarle el video.",
+    "accion": "Gira el celular. El botón de grabar estuvo apagado todo el tiempo.",
+    "pareja": "Juanito consigue clientes, Milo hace las cuentas. Anita desarma sus reglas con preguntas literales.",
+    "limite": "El compañero de la ventana sigue siendo niño. Si va mudo en una aparición, conserva su cara y se omite su pista.",
+    "grupo": "Secundarios",
+    "episodios": [
+      [
+        5,
+        "Leo"
+      ],
+      [
+        13,
+        "Milo"
+      ],
+      [
+        14,
+        "Kevin"
+      ]
+    ]
+  },
+  "anita": {
+    "id": "anita",
+    "nombre": "Anita",
+    "edad": "8",
+    "voz": "Zephyr",
+    "tipo": "La que copia todo",
+    "identidad": "Cola cobriza, mejillas rosadas, mochila y rosa fresa.",
+    "deseo": "Quiere que los grandes la dejen ayudar. Reproduce exactamente lo que vio, sobre todo lo que nadie quería enseñarle.",
+    "gesto": "Observa primero la mano del adulto. Ensaya el gesto detrás de la espalda y lo repite a tamaño doble.",
+    "direccion": "Niña curiosa, tono claro. Las barbaridades se dicen con orgullo de quien aprendió una palabra nueva.",
+    "frase": "Mami, ya sé cómo se hacen los platos chiquitos.",
+    "accion": "Levanta un platito, deja caer el grande dentro de una caja y empieza a repartir trozos.",
+    "pareja": "Patricia intenta darle buen ejemplo. Milo le delega cosas sin calcular lo literal que puede ser.",
+    "limite": "Dejar que resuelva algún problema de verdad. Nada de ceceo artificial ni dientes faltantes.",
+    "grupo": "Secundarios",
+    "episodios": [
+      [
+        5,
+        "Anita"
+      ],
+      [
+        14,
+        "Luz"
+      ]
+    ]
+  },
+  "patricia": {
+    "id": "patricia",
+    "nombre": "Patricia",
+    "edad": "37",
+    "voz": "Sulafat",
+    "tipo": "La que ya sabía",
+    "identidad": "Pelo caoba muy largo, blusa azul, pendientes de perla y collar corto.",
+    "deseo": "Quiere cinco minutos de tranquilidad. Detecta cada mentira por el detalle doméstico más pequeño. Frente a su madre se transforma en la niña que fue.",
+    "gesto": "Continúa cocinando o doblando ropa. Solo al oír su nombre completo deja quietas las manos.",
+    "direccion": "Adulta cálida y práctica. Amenaza bajando el tono. Frente a Tere te sale una excusa de niña sin cambiar de timbre.",
+    "frase": "El recogedor está detrás de la puerta. Y el otro plato que rompiste, ¿dónde está?",
+    "accion": "Saca de una maceta el segundo plato que nadie le había mencionado.",
+    "pareja": "Madre de Juanito y de Anita. Tere la devuelve a primaria. Con Iris se empeña en defender la respuesta equivocada.",
+    "limite": "No usar el enojo como único rasgo. Puede ser la primera que organiza la travesura.",
+    "grupo": "Secundarios",
+    "episodios": [
+      [
+        4,
+        "Tía Nelly"
+      ],
+      [
+        5,
+        "Mamá"
+      ],
+      [
+        15,
+        "Mamá"
+      ],
+      [
+        20,
+        "Jefa"
+      ]
+    ]
+  },
+  "tere": {
+    "id": "tere",
+    "nombre": "Tere",
+    "edad": "67",
+    "voz": "Gacrux",
+    "tipo": "La abuela que gana",
+    "identidad": "Moño alto plateado, cadena dorada, lentes pequeños y cárdigan uva.",
+    "deseo": "Disfruta de que todos crean que está distraída. Escucha lo necesario y se queda con lo mejor del negocio.",
+    "gesto": "Mira por encima de las gafas. Guarda el premio en la bolsa y pregunta qué fue lo que pasó.",
+    "direccion": "Mujer mayor de tono maduro, veloz y suave. Nunca anuncies que estás haciendo una broma.",
+    "frase": "Ese era el que me regaló tu abuelo en la boda. ¿Me alcanzas el otro?",
+    "accion": "Termina de romper la pareja del plato ella misma y abraza al nieto en secreto.",
+    "pareja": "Con Patricia manda. Frente a los nietos es la cómplice que nadie sospecha.",
+    "limite": "Evitar la voz temblorosa de cliché. A veces rompe una regla por cariño.",
+    "grupo": "Secundarios",
+    "episodios": [
+      [
+        2,
+        "Abuela"
+      ],
+      [
+        3,
+        "Mamá"
+      ],
+      [
+        4,
+        "Mamá"
+      ],
+      [
+        9,
+        "Abuela de Luis"
+      ],
+      [
+        12,
+        "Directora"
+      ],
+      [
+        15,
+        "Abuela"
+      ],
+      [
+        18,
+        "Doña Chela"
+      ]
+    ]
+  },
+  "eva": {
+    "id": "eva",
+    "nombre": "Eva",
+    "edad": "25",
+    "voz": "Despina",
+    "tipo": "La que lleva la cuenta",
+    "identidad": "Flequillo oscuro, gafas cuadradas, pendientes turquesa y amarillo vivo.",
+    "deseo": "Quiere que le reconozcan el trabajo. Mientras los demás discuten ya calculó quién les debe a quién.",
+    "gesto": "Acomoda dos cosas en paralelo. Al detectar una contradicción levanta las cejas en vez de la voz.",
+    "direccion": "Voz de mujer joven, muy clara y con ritmo de atención al público. Las correcciones suenan amables y definitivas.",
+    "frase": "En tu defensa, decía apto para lavavajillas. En la mía, eso era el ventilador.",
+    "accion": "Baja el interruptor. Cae la última cucharita clavada en el techo.",
+    "pareja": "Nico la obliga a improvisar. Vera la convence de invertir tiempo en algo que no sale a cuenta.",
+    "limite": "Reservar las cifras para situaciones que las necesiten. También puede equivocarse por exceso de método.",
+    "grupo": "Secundarios",
+    "episodios": [
+      [
+        3,
+        "Lola"
+      ],
+      [
+        8,
+        "Inés"
+      ],
+      [
+        10,
+        "Isa"
+      ],
+      [
+        17,
+        "Inés"
+      ],
+      [
+        18,
+        "Eva"
+      ]
+    ]
+  },
+  "tito": {
+    "id": "tito",
+    "nombre": "Tito",
+    "edad": "69",
+    "voz": "Algenib",
+    "tipo": "El veterano",
+    "identidad": "Bigote gris caído, lentes rectangulares y chaleco azul tinta.",
+    "deseo": "Le enternece ver a los jóvenes ensayar las mismas mentiras que él inventó. Sigue la corriente para ver hasta dónde llegan.",
+    "gesto": "Suspira por la nariz y resuelve sin mirar. Se va cuando los otros aún buscan una explicación.",
+    "direccion": "Voz madura con textura, volumen de cocina a primera hora. Cada frase suena a favor que ya hiciste cientos de veces.",
+    "frase": "Con cuidadito, mijo. Que despertamos a la abuela y nos toca lavar la vajilla de verdad.",
+    "accion": "Abre el cajón y saca una pila de platos de cartón pintados a mano.",
+    "pareja": "Lucho sigue siendo su niño. Con Tere mantiene la complicidad de dos viejos rivales.",
+    "limite": "La lentitud es una elección suya. Puede ganarle de mano a los cuatro jóvenes.",
+    "grupo": "Secundarios",
+    "episodios": [
+      [
+        1,
+        "Abuelo"
+      ],
+      [
+        8,
+        "Don Beto"
+      ],
+      [
+        17,
+        "Cliente"
+      ]
+    ]
+  },
+  "zorro": {
+    "id": "zorro",
+    "nombre": "El Zorro",
+    "edad": "0",
+    "voz": "—",
+    "tipo": "El testigo",
+    "identidad": "Pelaje naranja, pecho crema, orejas grandes y pañuelo rojo. Se usa el mismo dibujo del canal.",
+    "deseo": "Sabe dónde va a caer la comida. Entra antes del desastre y cobra cuando ya nadie está mirando.",
+    "gesto": "Las orejas apuntan al peligro. La cola frena. Solo entonces se mueve el resto del cuerpo.",
+    "direccion": "Sin voz. Usar uñas, tela del pañuelo y un resoplido breve. Nada de diálogo humano.",
+    "frase": "Se sienta bajo la mesa con la boca abierta antes de que caiga la primera miga.",
+    "accion": "Atrapa la empanada al vuelo y deja el plato intacto en el suelo.",
+    "pareja": "Con Juanito es el único que sabe el plan antes del primer diálogo.",
+    "limite": "Como máximo un pequeño gesto secundario cuando no tape el remate. Puede faltar sin explicación.",
+    "grupo": "Mascota",
+    "episodios": []
+  }
+}

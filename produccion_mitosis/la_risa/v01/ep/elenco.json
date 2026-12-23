@@ -1,0 +1,58 @@
+{
+  "actores": [
+    {
+      "id": "nico",
+      "modelo": "escolar",
+      "voz": null,
+      "rol": "escolar",
+      "aspecto": {
+        "principal": "#12634f",
+        "secundario": "#fffbee",
+        "acento": "#d4a940",
+        "peinado": "juvenil",
+        "ropa": "cardigan",
+        "cabello": "#eda334",
+        "accesorios": [],
+        "rasgos": {
+          "freckles": true
+        }
+      }
+    },
+    {
+      "id": "ines",
+      "modelo": "companera",
+      "voz": null,
+      "rol": "escolar",
+      "aspecto": {
+        "principal": "#125747",
+        "secundario": "#fffbee",
+        "acento": "#d4a940",
+        "peinado": "coleta",
+        "ropa": "cardigan",
+        "cabello": "#3c2823",
+        "accesorios": [],
+        "rasgos": {
+          "freckles": false
+        }
+      }
+    },
+    {
+      "id": "tomas",
+      "modelo": "escolar",
+      "voz": null,
+      "rol": "escolar",
+      "aspecto": {
+        "principal": "#175949",
+        "secundario": "#fffbee",
+        "acento": "#d4a940",
+        "peinado": "corto",
+        "ropa": "cardigan",
+        "cabello": "#1c1527",
+        "accesorios": [],
+        "rasgos": {
+          "freckles": false
+        }
+      }
+    }
+  ]
+}

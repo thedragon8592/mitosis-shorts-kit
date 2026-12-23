@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mitosis · Dirección de comedia"
+  short_description: "Ensaya voces, reacciones y montaje en Three.js"
+  default_prompt: "Usa $lo-direccion para revisar este guion de Mitosis sin reescribirlo. Comprueba el tiempo por bloque, la actuación del oyente y la claridad del remate."

@@ -1,0 +1,51 @@
+{
+  "risa": {
+    "obra": "Boy Laughing (5 y.o.)",
+    "autor": "Nakhas",
+    "url": "https://freesound.org/people/Nakhas/sounds/506937/",
+    "licencia": "CC0",
+    "uso": "Extracto con cambio de velocidad, ecualización y acústica de aula"
+  },
+  "profesora": {
+    "voz": "es-CO-SalomeNeural",
+    "uso": "voz temporal de prueba",
+    "lineas": [
+      "orden3.mp3",
+      "nombre2.mp3"
+    ]
+  },
+  "foley": [
+    {
+      "pagina": "https://bigsoundbank.com/campaign-morning-s0912.html",
+      "titulo": "Campaign Morning",
+      "detalle": "The campaign in the morning. Wind, birds...",
+      "credito": "BigSoundBank · Joseph Sardin",
+      "licencia": "CC0",
+      "fuente": "https://bigsoundbank.com/licenses.html"
+    },
+    {
+      "pagina": "https://bigsoundbank.com/cloth-s0013.html",
+      "titulo": "Cloth",
+      "detalle": "Cloth: Short tear (x2), tearing along (x2).",
+      "credito": "BigSoundBank · Joseph Sardin",
+      "licencia": "CC0",
+      "fuente": "https://bigsoundbank.com/licenses.html"
+    },
+    {
+      "pagina": "https://bigsoundbank.com/creaking-door-s0302.html",
+      "titulo": "Creaking Door #1",
+      "detalle": "Sound of a creaking door. Learn how to make a squeaking sound effects: https://www.libertivi.com/lelabodubruiteur_46",
+      "credito": "BigSoundBank · Joseph Sardin",
+      "licencia": "CC0",
+      "fuente": "https://bigsoundbank.com/licenses.html"
+    },
+    {
+      "pagina": "https://bigsoundbank.com/cup-on-a-table-s0627.html",
+      "titulo": "Cup on a table",
+      "detalle": "Bouncing a cup on a table.",
+      "credito": "BigSoundBank · Joseph Sardin",
+      "licencia": "CC0",
+      "fuente": "https://bigsoundbank.com/licenses.html"
+    }
+  ]
+}

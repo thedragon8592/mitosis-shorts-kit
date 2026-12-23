@@ -1,0 +1,213 @@
+{
+  "actores": [
+    {
+      "id": "juanito",
+      "modelo": "escolar",
+      "rol": "escolar",
+      "voz": "juanito",
+      "aspecto": {
+        "principal": "#2f8df0",
+        "rasgos": {
+          "blush": true
+        }
+      }
+    },
+    {
+      "id": "vendedor",
+      "modelo": "papa",
+      "voz": "vendedor",
+      "rol": "adulto",
+      "aspecto": {
+        "principal": "#f27730",
+        "secundario": "#a62d37",
+        "acento": "#ffe493",
+        "cabello": "#402328",
+        "accesorios": [
+          "bolsillo"
+        ],
+        "rasgos": {
+          "stubble": true
+        }
+      }
+    },
+    {
+      "id": "profesora",
+      "modelo": "profesora",
+      "rol": "profesora",
+      "voz": "profesora",
+      "aspecto": {
+        "principal": "#f4f6fa",
+        "secundario": "#1f7a7a"
+      }
+    },
+    {
+      "id": "vera",
+      "modelo": "joven",
+      "voz": "vera",
+      "aspecto": {
+        "principal": "#ef4051",
+        "secundario": "#812347",
+        "acento": "#ffd03c",
+        "cabello": "#342036",
+        "peinado": "coleta",
+        "accesorios": [
+          "collar"
+        ],
+        "rasgos": {
+          "ceja": -0.038,
+          "eye_dx": 0.028,
+          "ojos": 1.08
+        }
+      }
+    },
+    {
+      "id": "nico",
+      "modelo": "papa",
+      "voz": "nico",
+      "aspecto": {
+        "principal": "#643bc6",
+        "secundario": "#2b215b",
+        "acento": "#ffe882",
+        "cabello": "#a14224",
+        "peinado": "corto",
+        "ropa": "casaca",
+        "accesorios": [
+          "bolsillo",
+          "gorra"
+        ],
+        "rasgos": {
+          "stubble": false,
+          "ceja": 0.045,
+          "ojos": 1.08,
+          "eye_dx": -0.033,
+          "freckles": true
+        }
+      }
+    },
+    {
+      "id": "lucho",
+      "modelo": "policia",
+      "voz": "lucho",
+      "aspecto": {
+        "principal": "#018e7c",
+        "secundario": "#123d49",
+        "acento": "#fff077",
+        "cabello": "#251f32",
+        "ropa": "casual",
+        "accesorios": [
+          "bolsillo"
+        ],
+        "rasgos": {
+          "glasses": "square",
+          "ceja": -0.042,
+          "ojos": 0.92,
+          "eye_dx": 0.044
+        }
+      }
+    },
+    {
+      "id": "socio",
+      "modelo": "uniforme",
+      "voz": "socio",
+      "rol": "escolar",
+      "aspecto": {
+        "rasgos": {
+          "glasses": "round"
+        },
+        "principal": "#52bf96"
+      }
+    },
+    {
+      "id": "anita",
+      "modelo": "companera",
+      "voz": "anita",
+      "aspecto": {
+        "principal": "#f97098",
+        "secundario": "#943162",
+        "acento": "#ffd966",
+        "cabello": "#723422",
+        "rasgos": {
+          "blush": true,
+          "eye_dx": 0.035,
+          "ojos": 1.16
+        }
+      }
+    },
+    {
+      "id": "patricia",
+      "modelo": "cientifica",
+      "voz": "patricia",
+      "aspecto": {
+        "principal": "#128ac7",
+        "secundario": "#254675",
+        "acento": "#ffe69d",
+        "cabello": "#532130",
+        "peinado": "largo",
+        "ropa": "blusa",
+        "accesorios": [
+          "collar"
+        ],
+        "rasgos": {
+          "glasses": false,
+          "ceja": -0.06,
+          "eye_dx": 0.035
+        }
+      }
+    },
+    {
+      "id": "tere",
+      "modelo": "docente",
+      "voz": "tere",
+      "aspecto": {
+        "principal": "#a056b3",
+        "secundario": "#5e286c",
+        "acento": "#ffdb7b",
+        "cabello": "#a4a0ad",
+        "rasgos": {
+          "glasses": "round",
+          "blush": true,
+          "ojos": 0.86,
+          "eye_dx": 0.024
+        }
+      }
+    },
+    {
+      "id": "eva",
+      "modelo": "vestido",
+      "voz": "eva",
+      "aspecto": {
+        "principal": "#ffc132",
+        "secundario": "#e76527",
+        "acento": "#22c9b8",
+        "cabello": "#20253e",
+        "peinado": "bob",
+        "rasgos": {
+          "glasses": "square",
+          "ojos": 1.04,
+          "freckles": true,
+          "ceja": 0.026
+        }
+      }
+    },
+    {
+      "id": "tito",
+      "modelo": "director",
+      "voz": "tito",
+      "aspecto": {
+        "principal": "#1f536b",
+        "secundario": "#142f4e",
+        "acento": "#ff923d",
+        "cabello": "#a4a7b7",
+        "ropa": "cardigan",
+        "accesorios": [
+          "bolsillo"
+        ],
+        "rasgos": {
+          "ceja": 0.056,
+          "ojos": 0.86,
+          "eye_dx": -0.03
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,2122 @@
+[
+ {
+  "foco": "alumno",
+  "voz": [],
+  "ataques": 0,
+  "accion": 0,
+  "camara": {
+   "pos": [
+    0,
+    1.12,
+    3.12
+   ],
+   "target": [
+    0,
+    1.05,
+    0
+   ],
+   "fov": 68,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [],
+  "ataques": 0,
+  "accion": 0,
+  "camara": {
+   "pos": [
+    0,
+    1.1209057286101753,
+    3.1118484425084243
+   ],
+   "target": [
+    0,
+    1.05,
+    0
+   ],
+   "fov": 68,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [],
+  "ataques": 0,
+  "accion": 0,
+  "camara": {
+   "pos": [
+    0,
+    1.1218772088435933,
+    3.1031051204076605
+   ],
+   "target": [
+    0,
+    1.05,
+    0
+   ],
+   "fov": 68,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [
+   "alumno"
+  ],
+  "ataques": 0,
+  "accion": 0,
+  "camara": {
+   "pos": [
+    0,
+    1.1229045779567683,
+    3.0938587983890855
+   ],
+   "target": [
+    0,
+    1.05,
+    0
+   ],
+   "fov": 68,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [
+   "alumno"
+  ],
+  "ataques": 0,
+  "accion": 0,
+  "camara": {
+   "pos": [
+    0,
+    1.1239779732062136,
+    3.0841982411440783
+   ],
+   "target": [
+    0,
+    1.05,
+    0
+   ],
+   "fov": 68,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [
+   "alumno"
+  ],
+  "ataques": 0,
+  "accion": 0,
+  "camara": {
+   "pos": [
+    0,
+    1.1250875318484426,
+    3.0742122133640173
+   ],
+   "target": [
+    0,
+    1.05,
+    0
+   ],
+   "fov": 68,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [
+   "alumno"
+  ],
+  "ataques": 0,
+  "accion": 0,
+  "camara": {
+   "pos": [
+    0,
+    1.1262233911399688,
+    3.063989479740281
+   ],
+   "target": [
+    0,
+    1.05,
+    0
+   ],
+   "fov": 68,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [
+   "alumno"
+  ],
+  "ataques": 0,
+  "accion": 0,
+  "camara": {
+   "pos": [
+    0,
+    1.1273756883373058,
+    3.053618804964248
+   ],
+   "target": [
+    0,
+    1.05,
+    0
+   ],
+   "fov": 68,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [
+   "alumno"
+  ],
+  "ataques": 0,
+  "accion": 0,
+  "camara": {
+   "pos": [
+    0,
+    1.1285345606969672,
+    3.043188953727295
+   ],
+   "target": [
+    0,
+    1.05,
+    0
+   ],
+   "fov": 68,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [
+   "alumno"
+  ],
+  "ataques": 0,
+  "accion": 0,
+  "camara": {
+   "pos": [
+    0,
+    1.1296901454754664,
+    3.032788690720802
+   ],
+   "target": [
+    0,
+    1.05,
+    0
+   ],
+   "fov": 68,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [
+   "alumno"
+  ],
+  "ataques": 0,
+  "accion": 0,
+  "camara": {
+   "pos": [
+    0,
+    1.1308325799293169,
+    3.0225067806361468
+   ],
+   "target": [
+    0,
+    1.05,
+    0
+   ],
+   "fov": 68,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [
+   "alumno"
+  ],
+  "ataques": 0,
+  "accion": 0,
+  "camara": {
+   "pos": [
+    0,
+    1.1319520013150324,
+    3.0124319881647077
+   ],
+   "target": [
+    0,
+    1.05,
+    0
+   ],
+   "fov": 68,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [
+   "alumno"
+  ],
+  "ataques": 0,
+  "accion": 0,
+  "camara": {
+   "pos": [
+    0,
+    1.1330385468891264,
+    3.0026530779978633
+   ],
+   "target": [
+    0,
+    1.05,
+    0
+   ],
+   "fov": 68,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [
+   "alumno"
+  ],
+  "ataques": 0,
+  "accion": 0,
+  "camara": {
+   "pos": [
+    0,
+    1.1340823539081122,
+    2.993258814826991
+   ],
+   "target": [
+    0,
+    1.05,
+    0
+   ],
+   "fov": 68,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [
+   "alumno"
+  ],
+  "ataques": 0,
+  "accion": 0,
+  "camara": {
+   "pos": [
+    0,
+    1.1350735596285033,
+    2.9843379633434703
+   ],
+   "target": [
+    0,
+    1.05,
+    0
+   ],
+   "fov": 68,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [
+   "alumno"
+  ],
+  "ataques": 0,
+  "accion": 0,
+  "camara": {
+   "pos": [
+    0,
+    1.1360023013068135,
+    2.9759792882386784
+   ],
+   "target": [
+    0,
+    1.05,
+    0
+   ],
+   "fov": 68,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [
+   "alumno"
+  ],
+  "ataques": 0,
+  "accion": 0,
+  "camara": {
+   "pos": [
+    0,
+    1.1368587161995563,
+    2.9682715542039944
+   ],
+   "target": [
+    0,
+    1.05,
+    0
+   ],
+   "fov": 68,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [
+   "alumno"
+  ],
+  "ataques": 0,
+  "accion": 0,
+  "camara": {
+   "pos": [
+    0,
+    1.1376329415632447,
+    2.9613035259307963
+   ],
+   "target": [
+    0,
+    1.05,
+    0
+   ],
+   "fov": 68,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [
+   "alumno"
+  ],
+  "ataques": 0,
+  "accion": 0,
+  "camara": {
+   "pos": [
+    0,
+    1.1383151146543928,
+    2.9551639681104627
+   ],
+   "target": [
+    0,
+    1.05,
+    0
+   ],
+   "fov": 68,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [
+   "alumno"
+  ],
+  "ataques": 0,
+  "accion": 0,
+  "camara": {
+   "pos": [
+    0,
+    1.1388953727295141,
+    2.9499416454343717
+   ],
+   "target": [
+    0,
+    1.05,
+    0
+   ],
+   "fov": 68,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [
+   "alumno"
+  ],
+  "ataques": 0,
+  "accion": 0,
+  "camara": {
+   "pos": [
+    0,
+    1.139363853045122,
+    2.9457253225939013
+   ],
+   "target": [
+    0,
+    1.05,
+    0
+   ],
+   "fov": 68,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [
+   "alumno"
+  ],
+  "ataques": 0,
+  "accion": 0,
+  "camara": {
+   "pos": [
+    0,
+    1.1397106928577299,
+    2.9426037642804306
+   ],
+   "target": [
+    0,
+    1.05,
+    0
+   ],
+   "fov": 68,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [
+   "alumno"
+  ],
+  "ataques": 0,
+  "accion": 0,
+  "camara": {
+   "pos": [
+    0,
+    1.1399260294238511,
+    2.9406657351853376
+   ],
+   "target": [
+    0,
+    1.05,
+    0
+   ],
+   "fov": 68,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [
+   "alumno"
+  ],
+  "ataques": 0,
+  "accion": 0,
+  "camara": {
+   "pos": [
+    0,
+    1.14,
+    2.94
+   ],
+   "target": [
+    0,
+    1.05,
+    0
+   ],
+   "fov": 68,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "profe",
+  "voz": [
+   "alumno"
+  ],
+  "ataques": 0,
+  "accion": 0,
+  "camara": {
+   "pos": [
+    0.28,
+    1.4,
+    1.42
+   ],
+   "target": [
+    0.49,
+    1.43,
+    0
+   ],
+   "fov": 58,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "profe",
+  "voz": [
+   "alumno"
+  ],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    0.28,
+    1.4,
+    1.42
+   ],
+   "target": [
+    0.49,
+    1.43,
+    0
+   ],
+   "fov": 58,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "profe",
+  "voz": [
+   "alumno"
+  ],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    0.28,
+    1.4,
+    1.42
+   ],
+   "target": [
+    0.49,
+    1.43,
+    0
+   ],
+   "fov": 58,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "profe",
+  "voz": [
+   "alumno"
+  ],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    0.28,
+    1.4,
+    1.42
+   ],
+   "target": [
+    0.49,
+    1.43,
+    0
+   ],
+   "fov": 58,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "profe",
+  "voz": [
+   "alumno"
+  ],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    0.28,
+    1.4,
+    1.42
+   ],
+   "target": [
+    0.49,
+    1.43,
+    0
+   ],
+   "fov": 58,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "profe",
+  "voz": [
+   "alumno"
+  ],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    0.28,
+    1.4,
+    1.42
+   ],
+   "target": [
+    0.49,
+    1.43,
+    0
+   ],
+   "fov": 58,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "profe",
+  "voz": [
+   "alumno"
+  ],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    0.28,
+    1.4,
+    1.42
+   ],
+   "target": [
+    0.49,
+    1.43,
+    0
+   ],
+   "fov": 58,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "profe",
+  "voz": [
+   "alumno"
+  ],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    0.28,
+    1.4,
+    1.42
+   ],
+   "target": [
+    0.49,
+    1.43,
+    0
+   ],
+   "fov": 58,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "profe",
+  "voz": [
+   "alumno"
+  ],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    0.28,
+    1.4,
+    1.42
+   ],
+   "target": [
+    0.49,
+    1.43,
+    0
+   ],
+   "fov": 58,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "profe",
+  "voz": [
+   "alumno"
+  ],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    0.28,
+    1.4,
+    1.42
+   ],
+   "target": [
+    0.49,
+    1.43,
+    0
+   ],
+   "fov": 58,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "profe",
+  "voz": [
+   "alumno"
+  ],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    0.28,
+    1.4,
+    1.42
+   ],
+   "target": [
+    0.49,
+    1.43,
+    0
+   ],
+   "fov": 58,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "profe",
+  "voz": [
+   "alumno"
+  ],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    0.28,
+    1.4,
+    1.42
+   ],
+   "target": [
+    0.49,
+    1.43,
+    0
+   ],
+   "fov": 58,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "profe",
+  "voz": [
+   "alumno"
+  ],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    0.28,
+    1.4,
+    1.42
+   ],
+   "target": [
+    0.49,
+    1.43,
+    0
+   ],
+   "fov": 58,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "profe",
+  "voz": [
+   "alumno"
+  ],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    0.28,
+    1.4,
+    1.42
+   ],
+   "target": [
+    0.49,
+    1.43,
+    0
+   ],
+   "fov": 58,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "profe",
+  "voz": [
+   "alumno"
+  ],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    0.28,
+    1.4,
+    1.42
+   ],
+   "target": [
+    0.49,
+    1.43,
+    0
+   ],
+   "fov": 58,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "profe",
+  "voz": [
+   "alumno"
+  ],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    0.28,
+    1.4,
+    1.42
+   ],
+   "target": [
+    0.49,
+    1.43,
+    0
+   ],
+   "fov": 58,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "profe",
+  "voz": [
+   "alumno"
+  ],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    0.28,
+    1.4,
+    1.42
+   ],
+   "target": [
+    0.49,
+    1.43,
+    0
+   ],
+   "fov": 58,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "profe",
+  "voz": [
+   "alumno"
+  ],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    0.28,
+    1.4,
+    1.42
+   ],
+   "target": [
+    0.49,
+    1.43,
+    0
+   ],
+   "fov": 58,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "profe",
+  "voz": [
+   "alumno"
+  ],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    0.28,
+    1.4,
+    1.42
+   ],
+   "target": [
+    0.49,
+    1.43,
+    0
+   ],
+   "fov": 58,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "sobre",
+  "voz": [
+   "alumno"
+  ],
+  "ataques": 1,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    0,
+    1.22,
+    1.21
+   ],
+   "target": [
+    0,
+    1.05,
+    0.3
+   ],
+   "fov": 52,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "sobre",
+  "voz": [
+   "alumno"
+  ],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    0,
+    1.22,
+    1.21
+   ],
+   "target": [
+    0,
+    1.05,
+    0.3
+   ],
+   "fov": 52,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "sobre",
+  "voz": [],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    0,
+    1.22,
+    1.21
+   ],
+   "target": [
+    0,
+    1.05,
+    0.3
+   ],
+   "fov": 52,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "sobre",
+  "voz": [],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    0,
+    1.22,
+    1.21
+   ],
+   "target": [
+    0,
+    1.05,
+    0.3
+   ],
+   "fov": 52,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "sobre",
+  "voz": [],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    0,
+    1.22,
+    1.21
+   ],
+   "target": [
+    0,
+    1.05,
+    0.3
+   ],
+   "fov": 52,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "sobre",
+  "voz": [],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    0,
+    1.22,
+    1.21
+   ],
+   "target": [
+    0,
+    1.05,
+    0.3
+   ],
+   "fov": 52,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "sobre",
+  "voz": [],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    0,
+    1.22,
+    1.21
+   ],
+   "target": [
+    0,
+    1.05,
+    0.3
+   ],
+   "fov": 52,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "sobre",
+  "voz": [],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    0,
+    1.22,
+    1.21
+   ],
+   "target": [
+    0,
+    1.05,
+    0.3
+   ],
+   "fov": 52,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "sobre",
+  "voz": [
+   "profe"
+  ],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    0,
+    1.22,
+    1.21
+   ],
+   "target": [
+    0,
+    1.05,
+    0.3
+   ],
+   "fov": 52,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "sobre",
+  "voz": [
+   "profe"
+  ],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    0,
+    1.22,
+    1.21
+   ],
+   "target": [
+    0,
+    1.05,
+    0.3
+   ],
+   "fov": 52,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "sobre",
+  "voz": [
+   "profe"
+  ],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    0,
+    1.22,
+    1.21
+   ],
+   "target": [
+    0,
+    1.05,
+    0.3
+   ],
+   "fov": 52,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "sobre",
+  "voz": [
+   "profe"
+  ],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    0,
+    1.22,
+    1.21
+   ],
+   "target": [
+    0,
+    1.05,
+    0.3
+   ],
+   "fov": 52,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "sobre",
+  "voz": [
+   "profe"
+  ],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    0,
+    1.22,
+    1.21
+   ],
+   "target": [
+    0,
+    1.05,
+    0.3
+   ],
+   "fov": 52,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "sobre",
+  "voz": [
+   "profe"
+  ],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    0,
+    1.22,
+    1.21
+   ],
+   "target": [
+    0,
+    1.05,
+    0.3
+   ],
+   "fov": 52,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "sobre",
+  "voz": [
+   "profe"
+  ],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    0,
+    1.22,
+    1.21
+   ],
+   "target": [
+    0,
+    1.05,
+    0.3
+   ],
+   "fov": 52,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "sobre",
+  "voz": [
+   "profe"
+  ],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    0,
+    1.22,
+    1.21
+   ],
+   "target": [
+    0,
+    1.05,
+    0.3
+   ],
+   "fov": 52,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "sobre",
+  "voz": [
+   "profe"
+  ],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    0,
+    1.22,
+    1.21
+   ],
+   "target": [
+    0,
+    1.05,
+    0.3
+   ],
+   "fov": 52,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "sobre",
+  "voz": [
+   "profe"
+  ],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    0,
+    1.22,
+    1.21
+   ],
+   "target": [
+    0,
+    1.05,
+    0.3
+   ],
+   "fov": 52,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "sobre",
+  "voz": [
+   "profe"
+  ],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    0,
+    1.22,
+    1.21
+   ],
+   "target": [
+    0,
+    1.05,
+    0.3
+   ],
+   "fov": 52,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "sobre",
+  "voz": [
+   "profe"
+  ],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    0,
+    1.22,
+    1.21
+   ],
+   "target": [
+    0,
+    1.05,
+    0.3
+   ],
+   "fov": 52,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [
+   "profe"
+  ],
+  "ataques": 0,
+  "accion": 0,
+  "camara": {
+   "pos": [
+    -0.18,
+    1.38,
+    1.51
+   ],
+   "target": [
+    -0.49,
+    1.25,
+    0
+   ],
+   "fov": 62,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [
+   "profe"
+  ],
+  "ataques": 0,
+  "accion": 0,
+  "camara": {
+   "pos": [
+    -0.18,
+    1.38,
+    1.51
+   ],
+   "target": [
+    -0.49,
+    1.25,
+    0
+   ],
+   "fov": 62,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [
+   "profe"
+  ],
+  "ataques": 0,
+  "accion": 0,
+  "camara": {
+   "pos": [
+    -0.18,
+    1.38,
+    1.51
+   ],
+   "target": [
+    -0.49,
+    1.25,
+    0
+   ],
+   "fov": 62,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [
+   "profe"
+  ],
+  "ataques": 0,
+  "accion": 0,
+  "camara": {
+   "pos": [
+    -0.18,
+    1.38,
+    1.51
+   ],
+   "target": [
+    -0.49,
+    1.25,
+    0
+   ],
+   "fov": 62,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [
+   "profe"
+  ],
+  "ataques": 0,
+  "accion": 0,
+  "camara": {
+   "pos": [
+    -0.18,
+    1.38,
+    1.51
+   ],
+   "target": [
+    -0.49,
+    1.25,
+    0
+   ],
+   "fov": 62,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [
+   "profe"
+  ],
+  "ataques": 0,
+  "accion": 0,
+  "camara": {
+   "pos": [
+    -0.18,
+    1.38,
+    1.51
+   ],
+   "target": [
+    -0.49,
+    1.25,
+    0
+   ],
+   "fov": 62,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [
+   "profe"
+  ],
+  "ataques": 0,
+  "accion": 0,
+  "camara": {
+   "pos": [
+    -0.18,
+    1.38,
+    1.51
+   ],
+   "target": [
+    -0.49,
+    1.25,
+    0
+   ],
+   "fov": 62,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [
+   "profe"
+  ],
+  "ataques": 0,
+  "accion": 0,
+  "camara": {
+   "pos": [
+    -0.18,
+    1.38,
+    1.51
+   ],
+   "target": [
+    -0.49,
+    1.25,
+    0
+   ],
+   "fov": 62,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [
+   "profe"
+  ],
+  "ataques": 0,
+  "accion": 0,
+  "camara": {
+   "pos": [
+    -0.18,
+    1.38,
+    1.51
+   ],
+   "target": [
+    -0.49,
+    1.25,
+    0
+   ],
+   "fov": 62,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [
+   "profe"
+  ],
+  "ataques": 0,
+  "accion": 0,
+  "camara": {
+   "pos": [
+    -0.18,
+    1.38,
+    1.51
+   ],
+   "target": [
+    -0.49,
+    1.25,
+    0
+   ],
+   "fov": 62,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [
+   "profe"
+  ],
+  "ataques": 0,
+  "accion": 0,
+  "camara": {
+   "pos": [
+    -0.18,
+    1.38,
+    1.51
+   ],
+   "target": [
+    -0.49,
+    1.25,
+    0
+   ],
+   "fov": 62,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [
+   "profe"
+  ],
+  "ataques": 0,
+  "accion": 0,
+  "camara": {
+   "pos": [
+    -0.18,
+    1.38,
+    1.51
+   ],
+   "target": [
+    -0.49,
+    1.25,
+    0
+   ],
+   "fov": 62,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [
+   "profe"
+  ],
+  "ataques": 0,
+  "accion": 0,
+  "camara": {
+   "pos": [
+    -0.18,
+    1.38,
+    1.51
+   ],
+   "target": [
+    -0.49,
+    1.25,
+    0
+   ],
+   "fov": 62,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [
+   "profe"
+  ],
+  "ataques": 0,
+  "accion": 0,
+  "camara": {
+   "pos": [
+    -0.18,
+    1.38,
+    1.51
+   ],
+   "target": [
+    -0.49,
+    1.25,
+    0
+   ],
+   "fov": 62,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [
+   "profe"
+  ],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    -0.18,
+    1.38,
+    1.51
+   ],
+   "target": [
+    -0.49,
+    1.25,
+    0
+   ],
+   "fov": 62,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [
+   "profe"
+  ],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    -0.18,
+    1.38,
+    1.51
+   ],
+   "target": [
+    -0.49,
+    1.25,
+    0
+   ],
+   "fov": 62,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    -0.18,
+    1.38,
+    1.51
+   ],
+   "target": [
+    -0.49,
+    1.25,
+    0
+   ],
+   "fov": 62,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    -0.18,
+    1.38,
+    1.51
+   ],
+   "target": [
+    -0.49,
+    1.25,
+    0
+   ],
+   "fov": 62,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    -0.18,
+    1.38,
+    1.51
+   ],
+   "target": [
+    -0.49,
+    1.25,
+    0
+   ],
+   "fov": 62,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    -0.18,
+    1.38,
+    1.51
+   ],
+   "target": [
+    -0.49,
+    1.25,
+    0
+   ],
+   "fov": 62,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    -0.18,
+    1.38,
+    1.51
+   ],
+   "target": [
+    -0.49,
+    1.25,
+    0
+   ],
+   "fov": 62,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    -0.18,
+    1.38,
+    1.51
+   ],
+   "target": [
+    -0.49,
+    1.25,
+    0
+   ],
+   "fov": 62,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    -0.18,
+    1.38,
+    1.51
+   ],
+   "target": [
+    -0.49,
+    1.25,
+    0
+   ],
+   "fov": 62,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    -0.18,
+    1.38,
+    1.51
+   ],
+   "target": [
+    -0.49,
+    1.25,
+    0
+   ],
+   "fov": 62,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    -0.18,
+    1.38,
+    1.51
+   ],
+   "target": [
+    -0.49,
+    1.25,
+    0
+   ],
+   "fov": 62,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    -0.18,
+    1.38,
+    1.51
+   ],
+   "target": [
+    -0.49,
+    1.25,
+    0
+   ],
+   "fov": 62,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    -0.18,
+    1.38,
+    1.51
+   ],
+   "target": [
+    -0.49,
+    1.25,
+    0
+   ],
+   "fov": 62,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    -0.18,
+    1.38,
+    1.51
+   ],
+   "target": [
+    -0.49,
+    1.25,
+    0
+   ],
+   "fov": 62,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    -0.18,
+    1.38,
+    1.51
+   ],
+   "target": [
+    -0.49,
+    1.25,
+    0
+   ],
+   "fov": 62,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    -0.18,
+    1.38,
+    1.51
+   ],
+   "target": [
+    -0.49,
+    1.25,
+    0
+   ],
+   "fov": 62,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    -0.18,
+    1.38,
+    1.51
+   ],
+   "target": [
+    -0.49,
+    1.25,
+    0
+   ],
+   "fov": 62,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    -0.18,
+    1.38,
+    1.51
+   ],
+   "target": [
+    -0.49,
+    1.25,
+    0
+   ],
+   "fov": 62,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    -0.18,
+    1.38,
+    1.51
+   ],
+   "target": [
+    -0.49,
+    1.25,
+    0
+   ],
+   "fov": 62,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [],
+  "ataques": 0,
+  "accion": 1,
+  "camara": {
+   "pos": [
+    -0.18,
+    1.38,
+    1.51
+   ],
+   "target": [
+    -0.49,
+    1.25,
+    0
+   ],
+   "fov": 62,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [],
+  "ataques": 0,
+  "accion": 0,
+  "camara": {
+   "pos": [
+    -0.18,
+    1.38,
+    1.51
+   ],
+   "target": [
+    -0.49,
+    1.25,
+    0
+   ],
+   "fov": 62,
+   "roll": 0
+  }
+ },
+ {
+  "foco": "alumno",
+  "voz": [],
+  "ataques": 0,
+  "accion": 0,
+  "camara": {
+   "pos": [
+    -0.18,
+    1.38,
+    1.51
+   ],
+   "target": [
+    -0.49,
+    1.25,
+    0
+   ],
+   "fov": 62,
+   "roll": 0
+  }
+ }
+]

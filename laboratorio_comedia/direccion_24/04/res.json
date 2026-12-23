@@ -1,0 +1,32 @@
+{
+ "i": 4,
+ "id": "kQCC-OGn5RY",
+ "url": "https://www.youtube.com/shorts/kQCC-OGn5RY",
+ "canal": "UCoGDh1Xa3kUCpok24JN5DKA",
+ "titulo": "Que calor 🥵",
+ "dia": "20230809",
+ "sha256": "c874edcfdf8a880783f2c0bb4df59be6ca1d26bef403e4212fcc4a8410fa71d0",
+ "w": 360,
+ "h": 640,
+ "fps": 23.97602,
+ "frames": 358,
+ "s": 14.9316,
+ "audio_s": 15.0001,
+ "fin_previo": 358,
+ "voz_previa": true,
+ "cortes_previos": [
+  80,
+  144,
+  192,
+  220,
+  267
+ ],
+ "scenedetect": [
+  80,
+  144,
+  192,
+  220,
+  267
+ ],
+ "muestreo": 90
+}

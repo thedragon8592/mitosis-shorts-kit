@@ -1,6 +1,6 @@
 interface:
   display_name: "Lo · Cortos 2D en escenarios 3D"
   short_description: "Producción del canal con seis fuentes y checker de Rick"
-  default_prompt: "Usa $lo-shorts para continuar el corto con el estilo aprobado del canal, la escena 3D compartida y los controles de calidad."
+  default_prompt: "Lee CONTEXT.md y aplica $lo-shorts con la selección de Palomitas y Túnel. Mantén el elenco y las extremidades de tinta, usa $lo-direccion y el ejemplo de Nicolás para la actuación. Trabaja solo en la fase pedida."
 policy:
   allow_implicit_invocation: true
